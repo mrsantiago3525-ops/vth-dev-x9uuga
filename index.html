@@ -279,19 +279,19 @@ const STAGES=[
   intro:['Bajo el osario se abre un túnel de columnas y estatuas.\nCientos de guerreros de piedra, todos con la misma\nexpresión: un instante antes del miedo.','SERAPHYNE: «No son esculturas. Son personas.\nAlgo los miró... y no apartó la vista.»','Al fondo, una voz de mujer cuenta tus pasos. Te escuchó llegar.\nLos muros respiran. Algo muerde desde las grietas.'],
   waves:[['medusa']]},
  {title:'VI · MURALLAS DEL CASTILLO',sub:'La guardiana de piedra',
-  intro:['Sobre el túnel, el castillo de Valethorn se alza bajo una luna roja.\nEl viento trae el crujir de las cadenas\ny el hierro de mil armaduras negras.','SERAPHYNE: «Los Caballeros Negros de Valethorn.\nGente viva, con arcos y con órdenes.\nNo es su culpa... pero tampoco la mía.»','Al fondo, entre almenas rotas y estandartes desgarrados,\nalgo de piedra vela el paso hacia la Torre del Templo.'],
+  intro:['Sobre el túnel, el castillo de Valethorn se alza bajo una luna roja.\nEl viento trae el crujir de las cadenas\ny el hierro de mil armaduras negras.','SERAPHYNE: «Los Caballeros Negros de Valethorn.\nGente viva, con arcos y con órdenes.\nNo es su culpa... pero tampoco la mía.»','Al fondo, entre almenas rotas y estandartes desgarrados,\nalgo de piedra vela el paso hacia la Torre del Alba.'],
   waves:[['gargola']]},
- {title:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 1 · Salón de las Brasas',
-  intro:['Al otro lado de la puerta, la Torre del Templo no tiene escaleras:\ntiene un salón. Largo como una procesión,\nlleno de braseros que nunca se apagan\ny de estatuas élficas rotas.','SERAPHYNE: «El Sello I late en mi mano... y el fuego de aquí lo reconoce.\nNo es calor de hogar. Es hambre.»','Algo se arrastra bajo las brasas. Y de las sombras,\nespadas encendidas empiezan a moverse.'],
+ {title:'VII · LA TORRE DEL ALBA',sub:'Tramo 1 · Salón de las Brasas',
+  intro:['Al otro lado de la puerta, la Torre del Alba no tiene escaleras:\ntiene un salón. Largo como una procesión,\nlleno de braseros que nunca se apagan\ny de estatuas élficas rotas.','SERAPHYNE: «El Sello I late en mi mano... y el fuego de aquí lo reconoce.\nNo es calor de hogar. Es hambre.»','Algo se arrastra bajo las brasas. Y de las sombras,\nespadas encendidas empiezan a moverse.'],
   waves:[['knight']]},
- {title:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 2 · Escalera de los Coros',
-  intro:['ESCALERA DE LOS COROS\nTramo 2 de la Torre del Templo','La puerta del Salón de las Brasas da a una catedral\nsin techo: vitrales rotos, plumas grises en el aire\ny una escalera que sube y sube hasta perderse en la luz.','SERAPHYNE: «Aquí no había guardias. Había un coro.\nY algo sigue cantando.»'],
+ {title:'VII · LA TORRE DEL ALBA',sub:'Tramo 2 · Escalera de los Coros',
+  intro:['ESCALERA DE LOS COROS\nTramo 2 de la Torre del Alba','La puerta del Salón de las Brasas da a una catedral\nsin techo: vitrales rotos, plumas grises en el aire\ny una escalera que sube y sube hasta perderse en la luz.','SERAPHYNE: «Aquí no había guardias. Había un coro.\nY algo sigue cantando.»'],
   waves:[]},
- {title:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 3 · Cámara de la Súcubo',
-  intro:['CÁMARA DE LA SÚCUBO\nTramo 3 de la Torre del Templo','Aquí las paredes respiran. Los pasillos no son los mismos\nque viste al entrar, y de las grietas moradas\nte miran ojos que no parpadean a la vez.','SERAPHYNE: «Cuenta tus pasos. Y no confíes en los pasillos\nque parecen seguros.»'],
+ {title:'VII · LA TORRE DEL ALBA',sub:'Tramo 3 · Cámara de la Súcubo',
+  intro:['CÁMARA DE LA SÚCUBO\nTramo 3 de la Torre del Alba','Aquí las paredes respiran. Los pasillos no son los mismos\nque viste al entrar, y de las grietas moradas\nte miran ojos que no parpadean a la vez.','SERAPHYNE: «Cuenta tus pasos. Y no confíes en los pasillos\nque parecen seguros.»'],
   waves:[]},
  {title:"VIII · EL PUENTE DE VAEL'DRAXIS",sub:'Tramo 4 · el fuego avanza detrás de ti',
-  intro:["EL PUENTE DE VAEL'DRAXIS\nTramo 4 de la Torre del Templo",'Un puente de piedra negra sobre un abismo sin fondo,\ny en el cielo, el templo y un coliseo que parpadean\ncomo si no supieran cuál de los dos es real.','SERAPHYNE: «Hay fuego a mis espaldas y bocas bajo las tablas.\nNo me detendré a contarlas.»'],
+  intro:["EL PUENTE DE VAEL'DRAXIS\nTramo 4 de la Torre del Alba",'Un puente de piedra negra sobre un abismo sin fondo,\ny en el cielo, el templo y un coliseo que parpadean\ncomo si no supieran cuál de los dos es real.','SERAPHYNE: «Hay fuego a mis espaldas y bocas bajo las tablas.\nNo me detendré a contarlas.»'],
   waves:[]},
  {title:'IX · LA CIMA DE LA TORRE',sub:'Tramo 5 · la Cámara del Fragmento',
   intro:['LA CIMA DE LA TORRE\nTramo 5 · Cámara del Fragmento','La escalera final se retuerce entre espinas y cristales verdes.\nEl aire canta, bajito, con muchas voces a la vez.','SERAPHYNE: «Quedan pocos pasos. Que nadie me siga con esa canción.»'],
@@ -417,7 +417,7 @@ function drawDemoEnd(){ctx.fillStyle='#050308';ctx.fillRect(0,0,W,H);const c=Mat
  ctx.globalCompositeOperation='lighter';G(glowP,W/2,120,110+c*14,.8);G(glowP,W/2,120,36,1);ctx.globalCompositeOperation='source-over';
  ctx.fillStyle='#ff70d0';ctx.beginPath();const hs=1+.08*Math.max(0,Math.sin(frame*.12));ctx.save();ctx.translate(W/2,118);ctx.scale(hs,hs);ctx.moveTo(0,16);ctx.bezierCurveTo(-30,-6,-14,-30,0,-12);ctx.bezierCurveTo(14,-30,30,-6,0,16);ctx.fill();ctx.restore();
  ctx.textAlign='center';ctx.font='bold 28px Georgia';ctx.fillStyle='#f1c40f';ctx.fillText('FIN DE LA DEMO',W/2,210);
- ctx.font='italic 17px Georgia';ctx.fillStyle='#eadcc0';wrapText('Has cruzado el Puente de Vael\'draxis (Tramo 4 de la Torre del Templo).\nSellos I y II rotos · Escudo Solar en tu brazo.\nPróximamente: Tramo 5 · La cima de la Torre',W/2,240,26);
+ ctx.font='italic 17px Georgia';ctx.fillStyle='#eadcc0';wrapText('Has cruzado el Puente de Vael\'draxis (Tramo 4 de la Torre del Alba).\nSellos I y II rotos · Escudo Solar en tu brazo.\nPróximamente: Tramo 5 · La cima de la Torre',W/2,240,26);
  ctx.font='14px Georgia';ctx.fillStyle='#d8b0ff';ctx.fillText('Nivel '+SAVE.lv+' · Doble Salto'+(SAVE.sk.t?' · Tormenta Solar':'')+(SAVE.sk.p?' · Plasma Solar':'')+(SAVE.sk.r?' · Ráfaga Solar':'')+(SAVE.ab.flame?' · Llama Áurea':'')+(SAVE.ab.wall?' · Agarre de Muro':'')+(SAVE.ab.dash?' · Paso Solar':''),W/2,330);
  ctx.font='13px Georgia';ctx.fillStyle='#998';ctx.fillText('Tu progreso está guardado. Toca para volver al título.',W/2,400);ctx.textAlign='left';}
 
@@ -838,11 +838,11 @@ function nhFX2(e,dx){
   G(glowC,X,FLOOR-24,64,.9);G(glowC,mx,my,34,.9);ctx.restore();}
  if(e.st==='fire')nh72Draw(e);}
 function tramoTeaser(){if(state!=='play'||trans)return;toastT=0;for(const o of souls)gainXP(o.v);souls=[];SAVE.st=Math.max(SAVE.st||0,8);saveG();demoEnd=true;
- showCards(["FIN DEL TRAMO 4\nVIII · LA TORRE DEL TEMPLO · Puente de Vael'draxis",'Vael\'draxis cae de rodillas y el Sello II se rompe\ncon un sonido de campana vieja.\nSu escudo de brasa ahora arde en tu brazo, y al fondo del puente\nse abre la última escalera hacia la cima.','PRÓXIMAMENTE\nTramo 5 · La cima de la Torre'],()=>{state='ending';frame=0;});}
+ showCards(["FIN DEL TRAMO 4\nVIII · LA TORRE DEL ALBA · Puente de Vael'draxis",'Vael\'draxis cae de rodillas y el Sello II se rompe\ncon un sonido de campana vieja.\nSu escudo de brasa ahora arde en tu brazo, y al fondo del puente\nse abre la última escalera hacia la cima.','PRÓXIMAMENTE\nTramo 5 · La cima de la Torre'],()=>{state='ending';frame=0;});}
 
 // ---------- METROIDVANIA (v14): zonas conectadas, Altares del Sol, mapa, barreras de habilidad ----------
 // Zona = antigua "etapa" (0 Ruinas, 1 Bosque, 2 Catacumbas). Puertas en los extremos; jefes derrotados persisten en SAVE.bd; los enemigos reaparecen al reentrar.
-const ZN=['I · CIUDADELA DEL ALBA','II · BOSQUE DE LAS ESPINAS','III · CATACUMBAS CORRUPTAS','IV · CATACUMBAS PROFUNDAS','V · TÚNEL DE LAS ESTATUAS','VI · MURALLAS DEL CASTILLO','VII · LA TORRE DEL TEMPLO','VII · ESCALERA DE LOS COROS','VII · CÁMARA DE LA SÚCUBO','VIII · PUENTE DE VAEL\'DRAXIS','IX · LA CIMA DE LA TORRE'],ZS=['Ciudadela','Bosque','Catacumbas','Profundas','Estatuas','Murallas','Torre del Templo','Escalera de los Coros','Cámara de la Súcubo','Puente de Vael\'draxis','Cima de la Torre','Fin ▶'];
+const ZN=['I · CIUDADELA DEL ALBA','II · BOSQUE DE LAS ESPINAS','III · CATACUMBAS CORRUPTAS','IV · CATACUMBAS PROFUNDAS','V · TÚNEL DE LAS ESTATUAS','VI · MURALLAS DEL CASTILLO','VII · LA TORRE DEL ALBA','VII · ESCALERA DE LOS COROS','VII · CÁMARA DE LA SÚCUBO','VIII · PUENTE DE VAEL\'DRAXIS','IX · LA CIMA DE LA TORRE'],ZS=['Ciudadela','Bosque','Catacumbas','Profundas','Estatuas','Murallas','Torre del Alba','Escalera de los Coros','Cámara de la Súcubo','Puente de Vael\'draxis','Cima de la Torre','Fin ▶'];
 const ZW=[4200,7400,8900,10900,10300,12400,7400,7300,8400,9500,7700],ZGt=[3400,3600,7800,9200,8600,11000,7000,6500,7500,8200,6600],NC=[6,10,12,14,12,14,8,8,12,14,12],ZCOL=['#d4a84a','#6ab04c','#c060e0','#40e0ff','#7fd8a8','#d05040','#ff8a3a','#bcd4ff','#c04ad8','#ff7a2a','#7dff6a'],ZBOSS=[['captain'],['elf','witch'],['gorrath'],['nhaz'],['medusa'],['gargola'],['knight'],['bart'],['lilvaryn'],['vael'],['coro5']];
 // v29: UN Santuario de la Diosa por zona (cura, guarda y recarga PODER) + Brasas de la Diosa (reaparición sin curar, tras pruebas duras).
 // ALTK: 's' = Santuario · 'b' = Brasa · 'e' = Brasa extra solo en FÁCIL. Los índices de ALTD son los de SAVE.ai / SAVE.ad.
@@ -2464,7 +2464,7 @@ SCROLLS.m1='GRABADO EN LA ALMENA\n\n"Mil años de asedios no rindieron estas mur
 SCROLLS.m2='DIARIO DE UN CABO · CABALLEROS NEGROS DE VALETHORN\n\n"Nos llaman Caballeros Negros porque la armadura se ennegrece\nsola con el humo de la guerra. Somos el ejército de la reina\nIsolde: gente viva, con hambre y con miedo, que sangra como tú.\nNo es odio. Es el juramento. Y el juramento no se negocia."';
 SCROLLS.m4='PARTE DE GUARDIA · CUERPO DE GUARDIA\n\n"Turno de noche: tres escuderos, un arquero por almena.\nAnoto aquí que el puente del abismo lo bajaron desde la otra orilla\ny que nadie recuerda quién tiene la palanca.\nSi lees esto, los de la garita ya no contestan."';
 SCROLLS.m5='CARTEL DEL PATIO DE ARMAS\n\n"Aquí se instruía a los nuevos. Aquí también se les enterraba.\nLas gárgolas miran desde las vigas y cuentan los pasos:\nsi cruzas el foso sin mirar abajo, el patio te dejará pasar.\nLa Guardiana espera tras la puerta; el santuario queda a tu espalda."';
-SCROLLS.m3='INSCRIPCIÓN AL PIE DE LAS GÁRGOLAS\n\n"Las gárgolas velan el linaje de la reina Isolde desde antes\nde que hubiera reina. El Arquitecto las talló en piedra viva;\nRolgin, que todo lo prueba, les enseñó a obedecer.\nLa Torre del Templo no se abre con acero, sino con sellos:\nel primero duerme bajo las alas de la guardiana."';
+SCROLLS.m3='INSCRIPCIÓN AL PIE DE LAS GÁRGOLAS\n\n"Las gárgolas velan el linaje de la reina Isolde desde antes\nde que hubiera reina. El Arquitecto las talló en piedra viva;\nRolgin, que todo lo prueba, les enseñó a obedecer.\nLa Torre del Alba no se abre con acero, sino con sellos:\nel primero duerme bajo las alas de la guardiana."';
 const MU_WIND={x0:MM(4900),x1:MM(6200),f:.5},MU_SHR=MUR.shrine;
 let MZ=null;
 function mkMP(p){const o={x:p.x,y:p.y,w:p.w,y0:p.y,k:p.k,id:p.id,hide:0,dx:0,dy:0,st:0,t:0,rt:0,sh:0,ph:p.ph||0,per:p.per||240,ax:p.ax||0,ay:p.ay||0,r:p.r||0,bx:p.x,by:p.y,full:p.w,deco:p.deco,safe:p.safe,secret:p.secret};
@@ -2545,7 +2545,7 @@ function muUpd(){
  const Lt=M.lt;if(--Lt.t<=0){Lt.t=(rnd(360,860))|0;Lt.f=24;Lt.th=34+((Math.random()*30)|0);Lt.x=cam+rnd(60,740);Lt.seg=[];let x=Lt.x,y=0;while(y<230){Lt.seg.push([x,y]);x+=rnd(-26,26);y+=rnd(16,34);}}
  if(Lt.f>0)Lt.f--;if(Lt.th>0&&--Lt.th===0){S('rumble');shake=Math.max(shake,2);}
  // santuario del Paso Solar
- if(!hasAb('dash')&&Math.abs(P.x-MU_SHR)<44&&P.y>=FLOOR-60&&!trans){SAVE.ab.dash=1;saveG();S('pickup');S('rafaga');flash=Math.max(flash,16);shake=12;burst(MU_SHR,FLOOR-60,40,'#ffe27a',7);
+ if(!(window.V161&&V161.ok)&&!hasAb('dash')&&Math.abs(P.x-MU_SHR)<44&&P.y>=FLOOR-60&&!trans){SAVE.ab.dash=1;saveG();S('pickup');S('rafaga');flash=Math.max(flash,16);shake=12;burst(MU_SHR,FLOOR-60,40,'#ffe27a',7);
   showCards(['✦ HABILIDAD OBTENIDA ✦\nPASO SOLAR','Una brasa de sol dormía en el santuario,\nentre la piedra y el viento.','Pulsa DASH también en el AIRE:\nun impulso horizontal, una vez por salto.\nAtraviesa los abismos largos... y a quien te acose.'],()=>{state='play';toastTxt='PASO SOLAR · DASH en el aire (1 por salto) · ATRAVIESA ataques con su impulso';toastT=300;});return;}
  if(hasAb('dash')&&!M.adHint&&P.x>MM(5560)&&P.x<MM(6300)&&P.air===false){M.adHint=1;toastTxt='Abismo largo: salta, DOBLE SALTO y pulsa DASH en el aire';toastT=240;}
  muLevers();muSpawn();densUpd();
@@ -2621,7 +2621,7 @@ function drawPlatM(p){
 function drawMurLevers(){for(const l of MZ.lev){if(l.x<cam-60||l.x>cam+W+60)continue;const x=l.x;
   ctx.fillStyle='#3a3038';ctx.fillRect(x-14,FLOOR-14,28,14);ctx.fillStyle='#6a5c6c';ctx.fillRect(x-14,FLOOR-14,28,3);ctx.save();ctx.translate(x,FLOOR-14);ctx.rotate(l.on?.75:-.75);ctx.fillStyle='#8a7a68';ctx.fillRect(-2,-34,4,34);ctx.fillStyle=l.on?'#7dff9a':'#d03a40';ctx.beginPath();ctx.arc(0,-36,5,0,7);ctx.fill();ctx.restore();
   if(!l.on&&Math.abs(P.x-x)<190){const a=clamp((190-Math.abs(P.x-x))/60,0,1);ctx.globalAlpha=a;ctx.font='bold 11px Georgia';ctx.textAlign='center';ctx.fillStyle='#000';ctx.fillText('GOLPEA LA PALANCA · puente',x+1,FLOOR-63);ctx.fillStyle='#ffd8a0';ctx.fillText('GOLPEA LA PALANCA · puente',x,FLOOR-64);ctx.textAlign='left';ctx.globalAlpha=1;}}}
-function drawShrine(){const x=MU_SHR,got=hasAb('dash');if(x<cam-150||x>cam+W+150)return;
+function drawShrine(){const x=MU_SHR,got=(window.V161&&V161.ok)?V161.shrGot():hasAb('dash');if(x<cam-150||x>cam+W+150)return;
  ctx.fillStyle='#2a2430';ctx.fillRect(x-42,FLOOR-12,84,12);ctx.fillStyle='#4a4050';ctx.fillRect(x-30,FLOOR-34,60,22);ctx.fillStyle='#6a5c6c';ctx.fillRect(x-34,FLOOR-38,68,6);
  ctx.fillStyle='#352c3a';ctx.fillRect(x-48,FLOOR-96,10,84);ctx.fillRect(x+38,FLOOR-96,10,84);ctx.fillRect(x-52,FLOOR-102,104,8);
  const y=FLOOR-62+Math.sin(frame*.07)*4;
@@ -2646,7 +2646,7 @@ function drawMur(){
  // pergaminos
  for(const s of scrolls){if(s.r)continue;const y=s.y-16+Math.sin(frame*.08+s.x)*3;ctx.globalCompositeOperation='lighter';G(glowR,s.x,y,30,.5);ctx.globalCompositeOperation='source-over';ctx.fillStyle='#e8d4c0';ctx.fillRect(s.x-6,y-8,12,16);ctx.fillStyle='#7a2a30';ctx.fillRect(s.x-6,y-8,12,3);ctx.fillRect(s.x-6,y+5,12,3);}
  // cartel de salida
- for(const d of doors)if(d.to===6&&Math.abs(P.x-d.x)<520){ctx.textAlign='center';ctx.font='bold 13px Georgia';ctx.fillStyle='#000';ctx.fillText('VII · LA TORRE DEL TEMPLO',d.x+1,FLOOR-267);ctx.fillStyle=bossDone(5)?'#ffd0b8':'#8a7a80';ctx.fillText('VII · LA TORRE DEL TEMPLO',d.x,FLOOR-268);
+ for(const d of doors)if(d.to===6&&Math.abs(P.x-d.x)<520){ctx.textAlign='center';ctx.font='bold 13px Georgia';ctx.fillStyle='#000';ctx.fillText('VII · LA TORRE DEL ALBA',d.x+1,FLOOR-267);ctx.fillStyle=bossDone(5)?'#ffd0b8':'#8a7a80';ctx.fillText('VII · LA TORRE DEL ALBA',d.x,FLOOR-268);
   if(!SAVE.gt.sello1){ctx.font='11px Georgia';ctx.fillStyle='#c05050';ctx.fillText('Requiere el SELLO I',d.x,FLOOR-252);}ctx.textAlign='left';}
  // columnas y estandartes del paso de ronda (decoración en el mundo)
  for(let x=700;x<WORLD-1300;x+=520){if(x<cam-60||x>cam+W+60)continue;if(pits.some(p=>x>p.x-40&&x<p.x+p.w+40))continue;
@@ -2884,7 +2884,7 @@ function muDrop(e){const r=Math.random();
  burst(e.x,e.y-e.h*.5,e.type==='gmin'?12:10,e.type==='gmin'?'#8a8090':'#c33',4);
  for(const p of pickups)if(!p.keep&&overPit(p.x)){const q=overPit(p.x);p.x=(p.x<q.x+q.w/2)?q.x-20:q.x+q.w+20;}}
 
-// ---------- ZONA 7 (v27): LA TORRE DEL TEMPLO · Tramo 1 "Salón de las Brasas" ----------
+// ---------- ZONA 7 (v27): LA TORRE DEL ALBA · Tramo 1 "Salón de las Brasas" ----------
 // Salón largo de braseros y estatuas élficas rotas. Caballeros de Llama, Parásitos Oculares y braseros que lanzan pulsos de fuego.
 const TORD={ZW:7400,G1:7000,alt:[330,3100,6450],
  kn:[['kcap',5950]],oc:[3700,4800],
@@ -2920,7 +2920,7 @@ function torSetup(){
  const bs=[];const mk=(tr,id)=>tr.x.forEach((x,i)=>bs.push({x,T:tr.T,off:tr.off[i],id,ph:0,w:0}));mk(TORD.trapA,'A');mk(TORD.trapB,'B');
  TW={t:0,en,br:bs,emb:[],bgc:null,hint:{},wt:0,flick:0,shk:0};
  for(let i=0;i<70;i++)TW.emb.push({x:Math.random()*W,y:Math.random()*H,v:rnd(.3,1.2),s:rnd(1,2.6),ph:rnd(0,6.28)});
- banner={text:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 1 · Salón de las Brasas',t:210};
+ banner={text:'VII · LA TORRE DEL ALBA',sub:'Tramo 1 · Salón de las Brasas',t:210};
 }
 function torSpawn(){const M=TW;if(gateOn)return;
  let n=0;for(const e of enemies)if(!e.dead&&e.type!=='ocu'&&!e.sk)n++;
@@ -3122,7 +3122,7 @@ function t2Setup(){
  T2={t:0,init:0,en:T2D.enc.map(a=>Object.assign({es:null,gone:0},a)),par:T2D.par.map(a=>Object.assign({gone:0},a)),pm:[],hint:{},safe:{x:200,y:FLOOR},gr:0,fallHint:0,
   chCd:170,song:null,rings:[],fe:[],arena:null,vig:null,cv:0,rays:[],dq:[],dc:null,tc:0,bart:null,bk:[],bp:[]};
  for(let i=0;i<46;i++)T2.fe.push({x:Math.random()*W,y:Math.random()*H,v:rnd(.3,1.1),s:rnd(.6,1.5),ph:rnd(0,6.28),z:Math.random()<.22?1:0});
- banner={text:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 2 · Escalera de los Coros',t:210};
+ banner={text:'VII · LA TORRE DEL ALBA',sub:'Tramo 2 · Escalera de los Coros',t:210};
 }
 function t2Fall(){const M=T2;const s={x:M.safe.x,y:M.safe.y};
  for(let k=0;k<24&&s.y>=FLOOR-1&&overPit(s.x);k++)s.x+=(s.x<WORLD/2?-1:1)*60;
@@ -4832,7 +4832,7 @@ const A_H=a=>a.h;
 // ---- Epílogo / final real ----
 let EPI=null;
 const EPI_SC=[
- {k:'dawn',t:'Afuera, el amanecer rompe sobre la Torre del Templo.\nPor primera vez en mil años, el sol toca la cima.'},
+ {k:'dawn',t:'Afuera, el amanecer rompe sobre la Torre del Alba.\nPor primera vez en mil años, el sol toca la cima.'},
  {k:'hero',t:'Seraphyne se quita el yelmo. El viento de la cima le revuelve el cabello rojo.\nLa armadura está abollada. En su brazo derecho, grabados dorados: la Luz de la Maestra.'},
  {k:'scroll',t:'Desenrolla el pergamino que el Coro le dejó, y lee:',q:'«...El alma viva no se destruye, se desplaza. Quien sostenga la clave de la carne podrá abrir la celda del espíritu. Pero la luz debe ser pura, o el receptáculo arderá en ceniza junto al cautivo...»'},
  {k:'hero',t:'SERAPHYNE:',q:'«Querías mil años de reinado, anciano... Pero este secreto no es para un rey que se cae a pedazos. Es el boceto del arma con la que voy a desmantelar este continente.»'},
@@ -5589,7 +5589,7 @@ function t3Setup(){
   jw:T3D.jw.map(a=>Object.assign({st:0,t:0,cd:0,ph:rnd(0,6)},a)),amb:T3D.amb.map(a=>Object.assign({st:0,es:[]},a)),lock:null,
   dq:[],dc:null,cin:0,cb:null,nm:0,dream:0,warp:0,beat:0,eyes:[],fl:0,glit:0,sh:0,dev:0,wake:0,fade:0,fadeC:'#000',cl:[],lil:null,eri:null,vig:null};
  for(let i=0;i<14;i++)T3.eyes.push({x:rnd(0,W),y:rnd(14,230),r:rnd(7,15),ph:rnd(0,6.28),bl:rnd(0,300),z:rnd(.25,.6)});
- banner={text:'VII · LA TORRE DEL TEMPLO',sub:'Tramo 3 · Cámara de la Súcubo',t:210};
+ banner={text:'VII · LA TORRE DEL ALBA',sub:'Tramo 3 · Cámara de la Súcubo',t:210};
 }
 // ---- diálogo con retrato (genérico) ----
 function t3Say(lines,o){const M=T3;if(!M)return;M.dq=M.dq.concat(lines.map(l=>Object.assign({t:0},l)));if(o&&o.cin){M.cin=1;M.cb=o.cb||null;}}
@@ -6873,7 +6873,7 @@ function ecoDraw(){const C=ctx;if(state!=='play'||!P)return;const o=ECO();
  if(ECOUI.msgT>0){C.textAlign='center';C.font='bold 13px Georgia';C.fillStyle='#ffe08a';C.fillText(ECOUI.msg,x0+pw/2,y0+ph-36);}C.textAlign='left';}
 keymap.b='inv';keymap.B='inv';keymap.r='quick';keymap.R='quick';
 addEventListener('keydown',ev=>{if(ECOUI.open&&ev.key==='Escape'){ECOUI.open=null;ev.stopImmediatePropagation();ev.preventDefault();}},true);
-addEventListener('pointerdown',ev=>{if(!ECOUI.open)return;const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)*W/r.width,y=(ev.clientY-r.top)*H/r.height;ev.stopPropagation();ev.preventDefault();
+addEventListener('pointerdown',ev=>{if(!ECOUI.open)return;if(ECOUI.tab==='pg'&&UI73.read&&ev.target&&ev.target.closest&&ev.target.closest('#dp'))return;const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)*W/r.width,y=(ev.clientY-r.top)*H/r.height;ev.stopPropagation();ev.preventDefault();
  const hit=ECOUI.rows.find(q=>x>=q.x&&x<=q.x+q.w&&y>=q.y&&y<=q.y+q.h);if(!hit)return;if(hit.star){const o=ECO();o.qs=IORD[hit.i];saveG();ecoMsg('Uso rápido: '+IT54[o.qs].n);return;}ecoAct(hit.i);},true);
 (()=>{const bi=document.getElementById('bInv'),bq=document.getElementById('bQk'),qi=document.getElementById('bQkI'),qn=document.getElementById('bQkN');
  const tap=(el,f)=>el&&el.addEventListener('pointerdown',ev=>{ev.stopPropagation();ev.preventDefault();try{auInit()}catch(_){}f();});
@@ -10241,7 +10241,7 @@ ZBT[MZ_Z]=(ZBT[MZ_Z]||[]).concat(['bcol']);
 const MZ88={ph:0,t:0,u:0,ea:0,dl:0,dT:0,adv:0,ht:0,rt:0,said:0,ROOT:33330};
 const L88=[['ELFA','#9fe0a8','Las raíces no me encerraron, Seraphyne. Yo las llamé. Me escondí de lo que la Torre despertó.'],
  ['ELFA','#9fe0a8','El Coloso velaba mi sueño. Al caer, la raíz por fin me soltó.'],
- ['ELFA','#9fe0a8','Toma el Sello I. Abre la puerta de la Torre del Templo.'],
+ ['ELFA','#9fe0a8','Toma el Sello I. Abre la puerta de la Torre del Alba.'],
  ['ELFA','#9fe0a8','Pero escucha: cada alma que tomas te acerca a ser un engendro de oscuridad.'],
  ['SERAPHYNE','#ffd27a','No vine a salvar a nadie. Vine por poder.'],
  ['SERAPHYNE','#ffd27a','Si la oscuridad quiere mi nombre, que venga a pedírmelo.']];
@@ -10262,8 +10262,8 @@ function mz88Upd(){if(stage!==MZ_Z||state!=='play')return;const r=MZ75.cur,M=MZ8
  else if(M.ph===3){M.dT++;const L=L88[M.dl][2],full=M.dT*1.3>=L.length;
   if(M.adv&&M.dT>12){if(!full)M.dT=Math.ceil(L.length/1.3)+1;else{M.dl++;M.dT=0;S('pickup');}}else if(M.dT>L.length*3+300){M.dl++;M.dT=0;}
   if(M.dl>=L88.length){M.ph=4;M.t=0;mz88Grant();S('fanfare');flash=Math.max(flash,14);
-   showCards(['✦ OBJETO OBTENIDO ✦\nSELLO I','SELLO I\nAbre la puerta de la Zona V hacia la Torre del Templo.'],()=>{state='play';MZ88.ph=5;MZ88.t=0;S('rafaga');
-    banner={text:'EL SELLO I ES TUYO',sub:'Abre la puerta de la Zona V · Torre del Templo',t:220};toastTxt='✦ ↑ en el capullo: la raíz te lleva a la puerta de la Torre';toastT=300;});}}
+   showCards(['✦ OBJETO OBTENIDO ✦\nSELLO I','SELLO I\nAbre la puerta de la Zona V hacia la Torre del Alba.'],()=>{state='play';MZ88.ph=5;MZ88.t=0;S('rafaga');
+    banner={text:'EL SELLO I ES TUYO',sub:'Abre la puerta de la Zona V · Torre del Alba',t:220};toastTxt='✦ ↑ en el capullo: la raíz te lleva a la puerta de la Torre';toastT=300;});}}
  else if(M.ph===5){M.ea=Math.max(0,1-M.t/70);for(let i=0;i<4;i++)parts.push({x:MZX.elf+frnd(-34,34),y:FLOOR-frnd(5,175),vx:frnd(-.6,.6),vy:-frnd(.6,2.4),life:frnd(30,70),c:Math.random()<.5?'#fff6c8':'#bfffd0',s:frnd(2,4),glow:1});if(M.t>=72){M.ph=9;M.ea=0;}}
  if(!r||mz88Busy())return;
  // raíz-ascensor del Altar del Hueso (tras el Coloso) -> capullo de la Elfa
@@ -21300,14 +21300,15 @@ function style158(){
   const s=document.createElement('style');s.id='sty158';
   s.textContent=
     '#game.read158 #read119{left:30%;right:1.5%;top:2.4%;height:auto;min-height:29%;max-height:43%;z-index:9;'+
-      'padding:10px 14px 36px;overflow-y:auto;overflow-wrap:anywhere;word-break:break-word;'+
+      'padding:0 14px;overflow-y:auto;overflow-wrap:anywhere;word-break:break-word;'+
       'white-space:pre-wrap;font:clamp(11px,calc(3.15*var(--g)),16px)/1.45 Georgia}'+
+    '#game.read158 #read119>div:not(#hint158):not(#hint158up){padding:10px 0 46px}'+
     '#game.read158 #read119 button{float:right;position:sticky;top:0;z-index:2;'+
       'padding:8px 14px;min-height:36px;min-width:110px;font:bold 14px Georgia;cursor:pointer}'+
     '#hint158{position:sticky;bottom:0;left:0;right:0;text-align:center;pointer-events:none;'+
-      'background:linear-gradient(transparent,rgba(8,6,20,.96) 45%);color:#ffe08a;'+
+      'background:linear-gradient(transparent,rgba(8,6,20,1) 38%);color:#ffe08a;'+
       'font:bold 13px Georgia;padding:18px 8px 8px;display:none;letter-spacing:.02em}'+
-    '#game.read158 #read119.fit158 #hint158{display:none!important}#hint158up{position:sticky;top:0;z-index:1;clear:both;text-align:center;pointer-events:none;background:linear-gradient(rgba(8,6,20,.92) 45%,transparent);color:#ffe08a;font:bold 13px Georgia;padding:6px 120px 14px 8px;display:none;letter-spacing:.04em}#game.read158 .tc,#game.read158 #dp{z-index:20}';
+    '#game.read158 #read119.fit158 #hint158{display:none!important}#hint158up{position:sticky;top:0;z-index:1;clear:both;text-align:center;pointer-events:none;background:linear-gradient(rgba(8,6,20,1) 62%,transparent);color:#ffe08a;font:bold 13px Georgia;padding:6px 120px 14px 8px;display:none;letter-spacing:.04em}#game.read158 .tc,#game.read158 #dp{z-index:20}';
   document.head.appendChild(s);
 }
 
@@ -21915,7 +21916,7 @@ hook158b();
 V158.spdRead=6;
 V158.heldRead=0;
 V158._ksave=null;
-V158.eatFrame=-1;
+V158.uc=0;V158.eatFrame=-1;
 const MOVEK158=['down','left','right','jump','lookup','map','dash','sword','orb','special','punch','slide','swap'];
 
 function readingOpen158(){
@@ -21945,7 +21946,7 @@ function dirRead158(){
 }
 function applyScroll158(){
   if(!readingOpen158()){V158.heldRead=0;return 0;}
-  if(V158.eatFrame===(typeof frame==='number'?frame:-2))return 0;
+  if(V158.eatFrame===V158.uc)return 0;
   const d=dirRead158();
   if(!d){V158.heldRead=0;updateHint158();return 0;}
   V158.heldRead=(V158.heldRead||0)+1;
@@ -21969,7 +21970,7 @@ function eatMove158(){
   const heldS=MOVEK158.some(k=>V158._ksave[k]&&sc(k));
   const heldO=MOVEK158.some(k=>V158._ksave[k]&&!sc(k));
   if(typeof anyPress!=='undefined' && heldS && !heldO) anyPress=false;
-  V158.eatFrame=(typeof frame==='number'?frame:-1);
+  V158.eatFrame=V158.uc;
 }
 function restoreMove158(){
   if(!V158._ksave)return;
@@ -22009,7 +22010,7 @@ function hook158c(){
   }
   if(typeof update==='function'&&!update._v158c){
     const _u=update;
-    update=function(){const r=_u.apply(this,arguments);try{restoreMove158();}catch(_){}return r;};
+    update=function(){const r=_u.apply(this,arguments);try{restoreMove158();}catch(_){}V158.uc++;return r;};
     update._v158=update._v158||1;update._v158c=1;
   }
   if(typeof render==='function'&&!render._v158c){
@@ -22415,6 +22416,639 @@ const V159=window.V159={ver:159,ok:1,intro:{active:0,wait:0,t0:0,prog:0,mode:'',
   const boot=()=>setTimeout(()=>{if(!window.COVER159_OFF)loadImages();autoStart();},0);
   if(document.readyState==='complete')boot();else addEventListener('load',boot,{once:true});
 })();
+
+</script>
+
+<script>
+// ===== v160 TEST · FIN DE LA DEMO: Pozo de la Torre -> trampilla -> Vestíbulo de la Torre -> "Gracias por jugar la demo" =====
+// Solo se DESCONECTA la ruta vieja (raíz/pozo -> Murallas -> Brasas -> Coros -> Súcubo -> Vael'draxis). No se borra nada.
+// window.DEMO160_OFF=1 (antes de cargar) = vuelve al camino anterior.
+window.V160=(function(){
+  const V={ok:1,demo:window.DEMO160_OFF?0:1,Z:13,AX:300,DX:880,EX:1480,W:1700,
+    t:0,hatch:0,hOpen:0,hold:0,hop:0,dsh:0,dcd:0,hint:0,luD:0,fade:0,ft:0,end:0,et:0,mh:0,from:null,
+    btn:{x:260,y:372,w:280,h:44},em:[],
+    txt:{
+      title:'GRACIAS POR JUGAR LA DEMO',
+      lines:['Seraphyne cruzó el umbral de la Torre del Alba.','Lo que despierta allá arriba apenas empieza a pronunciar su nombre…'],
+      support:['Si te gustó, compártelo y cuéntanos qué te pareció:','tu apoyo ayuda a que el juego completo llegue a buen puerto.'],
+      foot:'Tu progreso está guardado.',btn:'VOLVER A LA PORTADA',
+      door:'Atrancada desde este lado… por ahora',murDoor:'Atrancada desde dentro…'}};
+  const Z=V.Z,AX=V.AX,DX=V.DX,EX=V.EX,VW=V.W;
+  const ORIG={render,update,drawWorld,drawFG,drawMap,drawEnding,enterZone,startTrans,loadAtAltar,mz88Obj};
+  // ---- registro de la zona 13 (mismo patrón que las zonas 11 y 12) ----
+  if(ZN.length!==13||ZW.length!==13||ALTD.length!==13){V.ok=0;return V;}
+  ZN.push('VII · VESTÍBULO DE LA TORRE');ZW.push(VW);ZGt.push(99999);NC.push(4);ZCOL.push('#c05a3a');ZBOSS.push([]);
+  ALTD.push([]);ALTK.push('');DOORD.push([]);GATED.push([]);CHESTD.push([]);ZSOL.push([]);XPL.push([]);XPK.push([]);FWD.push([]);
+  try{ZS[Z]='Vestíbulo de la Torre';}catch(_){}
+  STAGES[Z]={title:'VII · VESTÍBULO DE LA TORRE',sub:'Un lugar quieto, dentro del templo',waves:[],intro:[]};
+  try{DCOL[Z]=[200,110,80];}catch(_){}
+  const snd=n=>{try{S(n);}catch(_){}};
+  const G0=()=>(SAVE.gt||(SAVE.gt={}));
+  // ---- 1. la ruta vieja se desconecta ----
+  {const _st=startTrans;startTrans=function(z,x,f){
+    if(V.demo&&z===5&&x===11960&&stage===MZ_Z&&!trans){V.from=(typeof MZ75==='object'&&MZ75.cur)?MZ75.cur.id:'F';return _st.call(this,Z,AX,1);}
+    return _st.apply(this,arguments);};}
+  {const _o=mz88Obj;mz88Obj=function(){const o=_o.apply(this,arguments);
+    if(V.demo&&o&&o.t&&o.t.indexOf('Puerta de la Torre: Zona V')===0)return {r:'V',t:'Sube el Pozo de la Torre: la puerta de arriba cede con el SELLO I'};return o;};}
+  // ---- 2. entrar / salir de la zona ----
+  {const _ez=enterZone;enterZone=function(z,x,o){
+    if(z===Z)o=Object.assign({},o||{},{skip:1});
+    const r=_ez.call(this,z,x,o);
+    if(z===Z)arrive(x,o);else leave(z);
+    return r;};}
+  function arrive(x,o){
+    V.t=0;V.fade=0;V.ft=0;V.dcd=0;V.dsh=0;V.hold=0;V.hint=0;V.luD=0;V.hop=0;V.end=0;
+    try{MZ88.arr=0;}catch(_){}
+    const g=G0();g.vest160=1;saveG();
+    enemies.length=0;eproj.length=0;
+    if(o&&o.resume){P.x=AX+120;P.y=FLOOR;V.hOpen=0;V.hatch=0;}
+    else{P.x=AX;P.y=FLOOR-4;P.vy=-9.6;P.air=true;P.f=1;V.hop=34;V.hOpen=1;V.hatch=0;P.inv=Math.max(P.inv||0,60);
+      snd('creak');snd('clang');
+      for(let i=0;i<26;i++)parts.push({x:AX+frnd(-36,36),y:FLOOR-frnd(0,16),vx:frnd(-1.6,1.6),vy:-frnd(.4,2.6),life:frnd(30,64),c:i%2?'#6a5a52':'#b8a890',s:frnd(2,4),g:.03});}
+    banner={text:'VESTÍBULO DE LA TORRE',sub:'Sales por una trampilla del piso · aquí no hay nadie',t:200};}
+  function leave(z){const g=G0();if(g.vest160){g.vest160=0;saveG();}V.fade=0;
+    if(V.demo&&z===5)for(const d of doors)if(d.to===6){d.need=99;d.v160=1;}}
+  // reanudar al recargar: Continuar -> Vestíbulo (si aún no viste el final) o último altar
+  {const _la=loadAtAltar;loadAtAltar=function(dead){const g=SAVE.gt;
+    if(V.demo&&!dead&&g&&g.vest160&&!g.fin160){enterZone(Z,AX+120,{f:1,skip:1,resume:1});return;}
+    return _la.apply(this,arguments);};}
+  // ---- 3. lógica del Vestíbulo ----
+  function say(x,y,t,c,life){addText(x,y,t,c||'#ffd27a');texts[texts.length-1].life=life||200;}
+  function vtUpd(){
+    V.t++;if(V.dsh>0)V.dsh--;if(V.dcd>0)V.dcd--;if(V.hint>0)V.hint--;
+    P.x=clamp(P.x,56,VW-56);
+    if(enemies.length)enemies.length=0;
+    if(V.hop>0){V.hop--;P.vx=2.6;}
+    // trampilla: abierta al salir; se cierra detrás de ti
+    const nearH=Math.abs(P.x-AX)<46&&!P.air;
+    if(V.hOpen&&!V.hop&&(Math.abs(P.x-AX)>120||V.t>64)&&!(nearH&&K.down)){V.hOpen=0;snd('clang');}
+    if(!V.fade&&nearH&&K.down&&!trans){V.hold++;if(V.hold===1){V.hOpen=1;snd('creak');}
+      if(V.hold>=34){V.hold=0;const rx=MZX.elf-240;snd('mzWeave');toastTxt='▼ Bajas por la trampilla';toastT=120;startTrans(MZ_Z,rx,1);}}
+    else V.hold=0;
+    if(!V.fade&&nearH&&!V.hint&&V.t>90){V.hint=360;say(AX,FLOOR-120,'↓ mantener · bajar por la trampilla','#bbb',150);}
+    V.hatch+=((V.hOpen?1:0)-V.hatch)*.12;
+    // puerta atrancada
+    const nearD=Math.abs(P.x-DX)<80;
+    if(!V.fade&&nearD&&!V.dhint){V.dhint=1;say(DX,FLOOR-205,'↑ examinar','#bbb',120);}
+    if(!nearD)V.dhint=0;
+    if(!V.fade&&nearD&&K.lookup&&!V.luD&&V.dcd<=0&&!P.air){V.luD=1;V.dcd=190;V.dsh=18;snd('mzClank');snd('clang');shake=Math.max(shake,3);P.f=P.x<DX?1:-1;
+      say(DX,FLOOR-262,'SERAPHYNE: «'+V.txt.door+'.»','#ffd27a',210);}
+    if(!K.lookup)V.luD=0;
+    // fin de la demo: unos pasos más allá de la puerta, hacia la oscuridad
+    if(!V.fade&&P.x>=EX&&!P.air&&!trans){V.fade=1;V.ft=0;snd('note');}
+    if(V.fade){V.ft++;K.left=0;K.right=1;K.down=0;K.lookup=0;clearPR();P.inv=Math.max(P.inv||0,2);if(V.ft>=66)toEnd();}}
+  function toEnd(){const g=G0();g.fin160=(g.fin160|0)+1;g.vest160=0;saveG();
+    state='ending';demoEnd=false;V.end=1;V.et=0;V.fade=0;K.right=0;K.left=0;K.down=0;K.lookup=0;clearPR();anyPress=false;paused=false;
+    V.em=[];for(let i=0;i<40;i++)V.em.push({x:rnd(0,W),y:rnd(220,H),v:rnd(.15,.5),ph:rnd(0,6.28),s:rnd(1,2.4)});}
+  function back(){if(!V.end)return;V.end=0;V.et=0;demoEnd=false;anyPress=false;clearPR();toTitle();}
+  V.toEnd=toEnd;V.back=back;
+  function murHint(){if(V.mh>0)V.mh--;
+    for(const d of doors)if(d.to===6&&d.v160&&Math.abs(P.x-d.x)<150&&!V.mh){V.mh=420;say(d.x,FLOOR-215,V.txt.murDoor,'#ffc8b0',200);snd('mzClank');}}
+  {const _u=update;update=function(){
+    if(V.end&&state==='ending'){V.et++;anyPress=false;clearPR();for(const e of V.em){e.y-=e.v;e.x+=Math.sin(V.et*.02+e.ph)*.25;if(e.y<200){e.y=H+4;e.x=rnd(0,W);}}return;}
+    _u.apply(this,arguments);
+    if(state==='play'&&!paused&&!mapOpen&&!trans){if(stage===Z)vtUpd();else if(stage===5&&V.demo)murHint();}};}
+  // ---- 4. dibujo del Vestíbulo (usa el fondo y el piso de la Torre del Alba) ----
+  function drawDoor(x,y){const C=ctx,sh=V.dsh>0?Math.sin(V.dsh*1.9)*2.2:0,w=62,h=168;C.save();
+    // marco de piedra
+    C.fillStyle='#241a1e';C.beginPath();C.moveTo(x-w-12,y);C.lineTo(x-w-12,y-h+36);C.quadraticCurveTo(x,y-h-48,x+w+12,y-h+36);C.lineTo(x+w+12,y);C.closePath();C.fill();
+    C.fillStyle='#3a2a2e';C.fillRect(x-w-12,y-8,w*2+24,8);C.fillRect(x-w-12,y-h+30,10,h-22);C.fillRect(x+w+2,y-h+30,10,h-22);
+    // hoja de madera
+    const gd=C.createLinearGradient(0,y-h,0,y);gd.addColorStop(0,'#1a0f0a');gd.addColorStop(1,'#2f1c12');C.fillStyle=gd;
+    C.beginPath();C.moveTo(x-w,y-8);C.lineTo(x-w,y-h+34);C.quadraticCurveTo(x,y-h-38,x+w,y-h+34);C.lineTo(x+w,y-8);C.closePath();C.fill();
+    C.strokeStyle='rgba(0,0,0,.55)';C.lineWidth=2;for(let i=-3;i<=3;i++){C.beginPath();C.moveTo(x+i*17,y-8);C.lineTo(x+i*17,y-h+24+Math.abs(i)*6);C.stroke();}
+    // flejes de hierro
+    C.fillStyle='#4a4044';for(const yy of [y-132,y-48]){C.fillRect(x-w,yy,w*2,7);C.fillStyle='#6a5e60';for(let i=-3;i<=3;i++)C.fillRect(x+i*17-2,yy+2,4,3);C.fillStyle='#4a4044';}
+    // viga atrancando por dentro (se ve sobresalir del marco)
+    C.translate(sh,0);C.fillStyle='#4a3426';C.fillRect(x-w-26,y-96,w*2+52,17);C.fillStyle='#6a4c36';C.fillRect(x-w-26,y-96,w*2+52,4);C.fillStyle='rgba(0,0,0,.35)';C.fillRect(x-w-26,y-83,w*2+52,4);
+    C.fillStyle='#5a5054';for(const bx of [x-w-18,x+w+4]){C.fillRect(bx,y-104,14,33);C.fillStyle='#7a7074';C.fillRect(bx+5,y-97,4,4);C.fillStyle='#5a5054';}
+    // cerradura
+    C.fillStyle='#8a7440';C.beginPath();C.arc(x+w-22,y-70,5,0,7);C.fill();
+    C.restore();
+    // luz de los braseros sobre la puerta
+    C.save();C.globalCompositeOperation='lighter';G(glowR,x,y-80,150,.16+.05*Math.sin(frame*.2));C.restore();}
+  function drawHatch(x,y){const C=ctx,h=V.hatch,w=88;C.save();
+    if(h>.04){C.fillStyle='rgba(2,1,2,'+Math.min(1,h*1.4)+')';C.fillRect(x-w/2,y-3,w,Math.round(26*h)+4);
+      C.strokeStyle='rgba(120,90,60,'+h*.8+')';C.lineWidth=2;for(let i=0;i<3;i++){C.beginPath();C.moveTo(x-9,y+4+i*9);C.lineTo(x+9,y+4+i*9);C.stroke();}
+      C.globalCompositeOperation='lighter';G(glowR,x,y-8,70,.22*h);C.globalCompositeOperation='source-over';}
+    // marco y tapa (bisagra a la izquierda)
+    C.fillStyle='#2a1c14';C.fillRect(x-w/2-4,y-5,4,6);C.fillRect(x+w/2,y-5,4,6);
+    C.save();C.translate(x-w/2,y-2);C.rotate(-1.84*h);C.fillStyle='#4a3022';C.fillRect(0,-4,w,8);C.fillStyle='#6a4a34';C.fillRect(0,-4,w,2);
+    C.fillStyle='#4a4044';C.fillRect(8,-4,5,8);C.fillRect(w-14,-4,5,8);C.strokeStyle='#8a7a5a';C.lineWidth=2;C.beginPath();C.arc(w*.55,0,4,0,7);C.stroke();C.restore();
+    C.restore();}
+  function drawColumn(x){const C=ctx;C.fillStyle='#1b1317';C.fillRect(x-26,0,52,FLOOR);C.fillStyle='#2e2227';C.fillRect(x-26,0,6,FLOOR);C.fillStyle='#120c10';C.fillRect(x+16,0,10,FLOOR);
+    C.fillStyle='#3a2a2e';C.fillRect(x-32,FLOOR-22,64,22);C.fillRect(x-32,0,64,18);}
+  {const _dw=drawWorld;drawWorld=function(){
+    if(stage!==Z)return _dw.apply(this,arguments);
+    drawTorBG();ctx.fillStyle='rgba(5,1,6,.34)';ctx.fillRect(0,0,W,H);
+    ctx.save();ctx.translate(-cam,0);
+    drawTorFloor();
+    drawColumn(8);drawColumn(VW-8);
+    for(const bx of [DX-215,DX+215]){torPedestal(bx,1.15);torFlameDraw(bx,FLOOR-50,1.15,bx);
+      ctx.save();ctx.globalCompositeOperation='lighter';G(glowR,bx,FLOOR-60,110,.2+.05*Math.sin(frame*.25+bx));ctx.restore();}
+    drawDoor(DX,FLOOR);drawHatch(AX,FLOOR);
+    ctx.restore();};}
+  {const _fg=drawFG;drawFG=function(){if(stage!==Z)return _fg.apply(this,arguments);
+    const gr=ctx.createLinearGradient(1060-cam,0,VW-cam,0);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(.55,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,.94)');ctx.fillStyle=gr;ctx.fillRect(0,0,W,H);
+    const vg=ctx.createRadialGradient(W/2,H*.55,H*.35,W/2,H*.55,H*.95);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.45)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
+    if(V.fade){ctx.fillStyle='rgba(0,0,0,'+clamp((V.ft-8)/56,0,1)+')';ctx.fillRect(0,0,W,H);}};}
+  // mapa: panel sencillo para esta sala
+  {const _m=drawMap;drawMap=function(){if(stage!==Z){_m.apply(this,arguments);return;}
+    const C=ctx;C.fillStyle='#07040a';C.fillRect(0,0,W,H);C.textAlign='center';C.font='bold 22px Georgia';C.fillStyle='#f1c40f';C.fillText('VII · VESTÍBULO DE LA TORRE',W/2,60);
+    C.font='italic 14px Georgia';C.fillStyle='#aaa';C.fillText('Una sala corta y quieta, dentro del templo.',W/2,86);
+    const x0=150,x1=650,y=230;C.fillStyle='#2a2034';C.fillRect(x0,y-18,x1-x0,36);C.strokeStyle='#8a6a9a';C.strokeRect(x0+.5,y-17.5,x1-x0,36);
+    const sx=px=>x0+px/VW*(x1-x0);C.font='bold 12px Georgia';C.fillStyle='#ffe08a';C.fillText('▼ trampilla',sx(AX),y-28);C.fillStyle='#d0a070';C.fillText('puerta atrancada',sx(DX),y-28);
+    C.fillStyle='rgba(255,240,180,.95)';C.beginPath();C.arc(sx(clamp(P.x,0,VW)),y,5,0,7);C.fill();
+    C.font='12px Georgia';C.fillStyle='#887';C.fillText('Toca la pantalla · M · botón mapa para cerrar',W/2,H-24);C.textAlign='left';};}
+  // ---- 5. pantalla final ----
+  const GOLD=['#fff3b0','#ffd86a','#b8700c'];
+  function goldFill(y0,y1){const g=ctx.createLinearGradient(0,y0,0,y1);g.addColorStop(0,GOLD[0]);g.addColorStop(.5,GOLD[1]);g.addColorStop(1,GOLD[2]);return g;}
+  function drawEnd160(){const C=ctx,t=V.et,CV=V159.cover,im=CV&&CV.img;C.save();C.textAlign='left';
+    if(CV&&CV.ready&&im&&im.naturalWidth){const sc=Math.max(W/im.naturalWidth,H/im.naturalHeight),dw=im.naturalWidth*sc,dh=im.naturalHeight*sc;C.imageSmoothingEnabled=true;C.drawImage(im,(W-dw)/2,(H-dh)/2,dw,dh);}
+    else{const g=C.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1020');g.addColorStop(1,'#1a1a22');C.fillStyle=g;C.fillRect(0,0,W,H);
+      C.textAlign='center';C.font='bold 70px Georgia';C.fillStyle=goldFill(60,130);C.fillText('SERAPHYNE',W/2,130);C.font='italic 26px Georgia';C.fillStyle='#f0e0b8';C.fillText('Crónicas de Vaeldrith',W/2,176);}
+    // oscurece de la mitad hacia abajo para leer el texto (el logo queda a la vista)
+    const gb=C.createLinearGradient(0,168,0,226);gb.addColorStop(0,'rgba(4,6,12,0)');gb.addColorStop(1,'rgba(4,6,12,.94)');C.fillStyle=gb;C.fillRect(0,168,W,58);C.fillStyle='rgba(4,6,12,.94)';C.fillRect(0,226,W,H-226);C.fillStyle='rgba(4,6,12,.97)';C.fillRect(0,326,W,H-326);
+    // brasas
+    C.save();C.globalCompositeOperation='lighter';for(const e of V.em){const a=.25+.35*Math.sin(t*.05+e.ph);C.fillStyle='rgba(255,190,90,'+Math.max(0,a)+')';C.fillRect(e.x,e.y,e.s,e.s);}C.restore();
+    const a=clamp((t-8)/40,0,1);C.globalAlpha=a;C.textAlign='center';C.shadowColor='#000';C.shadowBlur=6;
+    C.font='bold 31px Georgia';C.fillStyle=goldFill(212,240);C.fillText(V.txt.title,W/2,238);C.shadowBlur=0;
+    C.strokeStyle='rgba(255,216,106,.55)';C.lineWidth=1.4;C.beginPath();C.moveTo(W/2-150,252);C.lineTo(W/2+150,252);C.stroke();
+    C.fillStyle='#ffd86a';C.beginPath();C.moveTo(W/2,246);C.lineTo(W/2+6,252);C.lineTo(W/2,258);C.lineTo(W/2-6,252);C.closePath();C.fill();
+    C.shadowColor='#000';C.shadowBlur=4;C.font='italic 16px Georgia';C.fillStyle='#eadcc0';V.txt.lines.forEach((s,i)=>C.fillText(s,W/2,284+i*22));
+    C.font='15px Georgia';C.fillStyle='#f0d79a';V.txt.support.forEach((s,i)=>C.fillText(s,W/2,336+i*20));C.shadowBlur=0;
+    // botón (mismo estilo dorado que la portada)
+    const r=V.btn,pr=V.press&&Date.now()-V.press<160;C.fillStyle='rgba(52,32,6,.78)';C.fillRect(r.x,r.y,r.w,r.h);if(pr){C.fillStyle='rgba(255,210,110,.28)';C.fillRect(r.x,r.y,r.w,r.h);}
+    C.strokeStyle=goldFill(r.y,r.y+r.h);C.lineWidth=2.4;C.strokeRect(r.x+.5,r.y+.5,r.w-1,r.h-1);C.strokeStyle='rgba(255,225,150,.28)';C.lineWidth=1;C.strokeRect(r.x+4.5,r.y+4.5,r.w-9,r.h-9);
+    C.globalCompositeOperation='lighter';C.fillStyle='rgba(255,170,50,'+(.10+.05*Math.sin(t*.04))+')';C.fillRect(r.x,r.y,r.w,r.h);C.globalCompositeOperation='source-over';
+    C.shadowColor='#000';C.shadowBlur=4;C.font='bold 17px Georgia';C.fillStyle='#fff1c4';C.fillText(V.txt.btn,r.x+r.w/2,r.y+r.h/2+6);C.shadowBlur=0;
+    C.font='11px Georgia';C.fillStyle='#998';C.fillText(V.txt.foot,W/2,H-8);
+    C.globalAlpha=1;
+    // entrada desde negro
+    const f=1-clamp(t/36,0,1);if(f>0){C.fillStyle='rgba(0,0,0,'+f+')';C.fillRect(0,0,W,H);}
+    C.restore();}
+  V.drawEnd=drawEnd160;
+  {const _de=drawEnding;drawEnding=function(){if(V.end)return drawEnd160();return _de.apply(this,arguments);};}
+  // la pantalla final esconde los botones táctiles (misma clase que usa la portada)
+  {const _r=render;render=function(){_r.apply(this,arguments);if(V.end&&state==='ending'){const g=document.getElementById('game');if(g&&!g.classList.contains('menu'))g.classList.add('menu');}};}
+  // toque / teclado del botón
+  const inBtn=q=>q.x>=V.btn.x&&q.x<=V.btn.x+V.btn.w&&q.y>=V.btn.y&&q.y<=V.btn.y+V.btn.h;
+  addEventListener('pointerdown',ev=>{if(!V.end||state!=='ending'||ev.target!==cv)return;
+    const q=dmPt(ev);ev.stopPropagation();ev.preventDefault();anyPress=false;
+    if(V.et>50&&inBtn(q)){V.press=Date.now();try{auInit();}catch(_){}back();}},true);
+  addEventListener('keydown',ev=>{if(!V.end||state!=='ending')return;ev.stopPropagation();ev.preventDefault();if(V.et>50&&(ev.key==='Enter'||ev.key===' '))back();},true);
+  // conserva las marcas (_v158, etc.) de los parches anteriores sobre las funciones que envolvimos
+  for(const n in ORIG){const nf=window[n],of=ORIG[n];if(typeof nf==='function'&&nf!==of)for(const k of Object.keys(of))if(!(k in nf))nf[k]=of[k];}
+  return V;
+})();
+
+</script>
+
+<script>
+// ===== v161 TEST · Murallas: primera visita SIN Paso Solar, la Gárgola habla, persecución en la cornisa =====
+// - El santuario intermedio ya no da el Paso Solar: da una HOJA DE COMBATE (Tajo del Vendaval; si ya lo tienes, Danza del Eco).
+// - El Paso Solar se gana al vencer a la Gárgola (eso ya existía). Al volver, la Barrera de Luz guarda un cofre secreto nuevo (z6s).
+// - Más plataformas móviles; todos los saltos de la ruta se pueden hacer sin dash aéreo (verificado con un bot).
+// - La Gárgola habla por el camino (cuadros cortos que no pausan, una sola vez por partida) y en la pelea (7a, 7b).
+// - Persecución en la cornisa de viento: vuela por las almenas y se lanza en picada. Aviso: sombra + ojos rojos (sin sonido).
+// window.V161_OFF=1 (antes de cargar) = sin cambios.
+window.V161=(function(){
+  if(window.V161_OFF)return {ok:0};
+  const V={ok:1,on:1,
+    L:{1:'La luna sangra por los que suben. Esta noche, por ti.',
+       2:'El abismo tiene hambre. Yo solo tengo paciencia.',
+       3:'Este altar ya solo da migajas. Lo que buscas, lo tengo yo.',
+       4:'¡Corre, niña del sol! Mis alas son más viejas que tu reino.',
+       5:'Sigues viva... La piedra recuerda a los tercos.',
+       6:'Más allá de esta puerta, solo yo. Y mi juramento.',
+       '7a':'Siglos de guardia. Tú solo eres una noche.',
+       '7b':'¡Que mi reina oiga temblar la muralla!'},
+    TRIG:{1:260,2:3990,6:10740},
+    CH0:6050,CH1:8290,CHEND:8350,     // persecución: de la cornisa al Santuario (8350, zona segura)
+    SECRET:{gate:{x:5800,base:200},chest:{id:'z6s',x:5905,y:200,rw:'mx'},step:{x:5575,y:300,w:60},ledge:{x:5650,y:200,w:300}},
+    box:null,q:[],ch:null,cnt:{say:0,dive:0,hit:0,warnSnd:0},log:[],noChase:0};
+  const ORIG={update,drawPlay,garAI,anyHeld140,translate140,rows94,showCards};
+  const said=n=>!!(SAVE&&SAVE.gt&&SAVE.gt['gl161_'+n]);
+  const alive=()=>!(SAVE&&SAVE.bd&&SAVE.bd.gargola);
+  // ---------- 1) geometría de las Murallas ----------
+  try{
+    const fp=(x)=>MUR.pits.find(p=>p[0]===x);
+    let p;
+    if((p=fp(6100)))p[1]=290;          // foso de la cornisa: más ancho
+    if((p=fp(6700)))p[1]=320;
+    const fq=(x)=>MUR.pl.find(q=>q.x===x);
+    let q;
+    if((q=fq(6185)))Object.assign(q,{x:6200,w:64,k:'h',ax:45,per:260,ph:0});
+    if((q=fq(6790)))Object.assign(q,{x:6800,w:64,k:'v',ay:40,per:280,ph:.7});
+    const S=V.SECRET;
+    MUR.pl.push(
+      {x:6930,y:335,w:52,k:'c'},
+      {x:8680,y:330,w:70,k:'h',ax:50,per:260,ph:0,v161:1},{x:8865,y:300,w:70,k:'v',ay:40,per:300,ph:1.6,v161:1},
+      {x:9280,y:340,w:56,k:'c'},{x:9395,y:300,w:70,k:'h',ax:55,per:250,ph:.8,v161:1},{x:9530,y:330,w:56,k:'c'},
+      {x:S.step.x,y:S.step.y,w:S.step.w,k:'s'},{x:S.ledge.x,y:S.ledge.y,w:S.ledge.w,k:'s'});
+    const g=GATED[5].find(g=>g.id==='z6d');if(g)Object.assign(g,{x:S.gate.x,base:S.gate.base});
+    if(!CHESTD[5].some(c=>c.id===S.chest.id))CHESTD[5].push(Object.assign({},S.chest));
+  }catch(e){V.ok=0;V.err=String(e);}
+  // ---------- 2) hojas de combate nuevas (sistema de V140) ----------
+  const NEWS={vendaval:{id:'sh_vend',z:-1,x:0,name:'Tajo del Vendaval',ab:'vendaval',ic:'≋',col:'#9fe8ff'},
+              eco:{id:'sh_eco',z:-1,x:0,name:'Danza del Eco',ab:'eco',ic:'✧',col:'#e6c8ff'}};
+  const TOAST={vendaval:'✦ Tajo del Vendaval: en el AIRE pulsa 🔆 / L para un tajo de viento (30 de maná)',
+               eco:'✦ Danza del Eco: técnica aprendida · úsala desde tus hechizos'};
+  V.PRICE={vendaval:450,eco:450};
+  try{Object.assign(V140.SHEETS,NEWS);Object.assign(V140.PRICE,V.PRICE);}catch(_){}
+  const ownedNew=k=>!!(SAVE&&SAVE.ab&&SAVE.ab[NEWS[k].ab]);
+  V.pickSheet=function(){if(!ownedNew('vendaval')&&!(SAVE.sh140&&SAVE.sh140.vendaval))return 'vendaval';if(!ownedNew('eco')&&!(SAVE.sh140&&SAVE.sh140.eco))return 'eco';return null;};
+  anyHeld140=function(){if(ORIG.anyHeld140.apply(this,arguments))return true;return !!(SAVE&&SAVE.sh140&&(SAVE.sh140.vendaval||SAVE.sh140.eco));};
+  translate140=function(k){
+    if(!NEWS[k])return ORIG.translate140.apply(this,arguments);
+    const s=NEWS[k];
+    if(ownedNew(k)){if(typeof ecoMsg==='function')ecoMsg('Ya dominas '+(k==='eco'?'la ':'el ')+s.name);return false;}
+    if(!held140(k)){if(typeof ecoMsg==='function')ecoMsg('Primero hay que encontrar la hoja');return false;}
+    if(!(ECOUI&&ECOUI.open==='shop')){if(typeof ecoMsg==='function')ecoMsg('Se traduce con Ozmar');return false;}
+    const o=typeof ECO==='function'?ECO():null,price=V.PRICE[k];
+    if(!o||o.ag<price){if(ECOUI){ECOUI.err=120;ECOUI.need=price;}try{S('resist');}catch(_){}return false;}
+    o.ag-=price;SAVE.ab=SAVE.ab||{};SAVE.ab[s.ab]=1;if(SAVE.sh140)delete SAVE.sh140[k];
+    try{saveG();}catch(_){}
+    V140.cnt.tr=(V140.cnt.tr|0)+1;V140.lastTr=k;
+    try{S('pickup');if(typeof ecoMsg==='function')ecoMsg('Aprendida: '+s.name);toastTxt=TOAST[k];toastT=280;}catch(_){}
+    return true;};
+  rows94=function(t){
+    const L=ORIG.rows94.apply(this,arguments);
+    if(t!==1)return L;
+    for(const k of ['vendaval','eco']){
+      if(!held140(k)||ownedNew(k))continue;
+      L.push({i:NEWS[k].ic,c:NEWS[k].col,n:NEWS[k].name,
+        d:'HOJA · Traducir la hoja de combate del santuario de las Murallas (más barato que comprar la técnica).',
+        p:V.PRICE[k],x:'traducir',go:function(){translate140(k);}});
+    }
+    return L;};
+  // ---------- 3) frases de la Gárgola (no pausan, una vez por partida) ----------
+  V.say=function(n){
+    if(!SAVE)return false;SAVE.gt=SAVE.gt||{};
+    if(SAVE.gt['gl161_'+n])return false;
+    SAVE.gt['gl161_'+n]=1;try{saveG();}catch(_){}
+    V.q.push({n,txt:V.L[n],t:0,T:250});V.cnt.say++;V.log.push(n);return true;};
+  const d100busy=()=>{try{return typeof D100==='object'&&D100&&!!D100.cur;}catch(_){return false;}};
+  function boxUpd(){if(d100busy())return;if(!V.box&&V.q.length)V.box=V.q.shift();if(V.box&&++V.box.t>=V.box.T)V.box=null;}
+  function wrap(C,txt,maxW){const w=txt.split(' ');const out=[];let l='';for(const x of w){const t=l?l+' '+x:x;if(C.measureText(t).width>maxW&&l){out.push(l);l=x;}else l=t;}if(l)out.push(l);return out;}
+  function boxDraw(){const b=V.box;if(!b||d100busy())return;const C=ctx;
+    const a=Math.min(1,b.t/12,(b.T-b.t)/16);if(a<=0)return;
+    C.save();C.globalAlpha=a;C.font='italic 15px Georgia';
+    const lines=wrap(C,'«'+b.txt+'»',510),bw=550,bh=32+lines.length*19,bx=240,by=12;V.boxR={x:bx,y:by,w:bw,h:bh};
+    C.fillStyle='rgba(12,6,10,.82)';C.fillRect(bx,by,bw,bh);
+    C.strokeStyle='rgba(200,60,50,.85)';C.lineWidth=1.5;C.strokeRect(bx+.5,by+.5,bw-1,bh-1);
+    C.fillStyle='#ff5a4a';C.beginPath();C.arc(bx+16,by+14,3.2,0,6.283);C.arc(bx+26,by+14,3.2,0,6.283);C.fill();
+    C.font='bold 11px Georgia';C.fillStyle='#e8a090';C.textAlign='left';C.fillText('LA GÁRGOLA',bx+36,by+18);
+    C.font='italic 15px Georgia';C.fillStyle='#f4e6d8';lines.forEach((l,i)=>C.fillText(l,bx+16,by+38+i*19));
+    C.restore();C.textAlign='left';}
+  // ---------- 4) santuario intermedio: hoja de combate + frase 3 ----------
+  V.shrGot=()=>!!(SAVE&&SAVE.gt&&SAVE.gt.shr161);
+  function shrineUpd(){
+    if(V.shrGot()||Math.abs(P.x-MU_SHR)>=44||P.y<FLOOR-60||trans)return;
+    SAVE.gt.shr161=1;const k=V.pickSheet();V.shrSheet=k;
+    try{S('pickup');flash=Math.max(flash,10);burst(MU_SHR,FLOOR-60,30,'#ffe27a',6);}catch(_){}
+    if(alive())V.say(3);
+    if(k)takeSheet140(k);
+    else{try{gainXP(40);toastTxt='El santuario solo guardaba migajas de luz (+almas)';toastT=200;}catch(_){}}
+    try{saveG();}catch(_){}}
+  // ---------- 5) persecución ----------
+  const ALT=()=>(typeof ALTD==='object'&&ALTD[5])||[];
+  const safeX=x=>ALT().some(a=>Math.abs(a-x)<150)||(typeof doors!=='undefined'&&doors.some(d=>Math.abs(d.x-x)<150));
+  const surfY=x=>{if(!P.air&&Math.abs(P.x-x)<80)return P.y;let y=FLOOR;for(const q of platforms)if(!q.hide&&x>q.x&&x<q.x+q.w&&q.y<y&&q.y>P.y-40)y=q.y;return y;};
+  V.WARN=()=>Math.round(54*((DM()&&DM().tele)||1));
+  V.dmg=()=>8; // hurtHz lo escala por tramo y dificultad (normal: 13)
+  function chStart(){V.ch={st:'cruise',t:110,x:P.x-520,y:118,tx:0,ty:0,side:1,n:0,sh:0,eye:0,f:1,fr:0,hit:0,warnT:0,a0x:0,a0y:0};V.say(4);}
+  function chUpd(){const c=V.ch;if(!c)return;c.fr++;
+    if(P.x>=V.CH1&&c.st!=='leave'){c.st='leave';c.t=90;SAVE.gt.ch161=1;try{saveG();}catch(_){}V.say(5);}
+    const pause=P.x<V.CH0-60;
+    if(c.st==='cruise'){c.eye=Math.max(.25,c.eye*.95);c.sh*=.85;
+      const hx=P.x+c.side*230,hy=118+Math.sin(c.fr*.07)*10;c.x+=Math.max(-7,Math.min(7,(hx-c.x)*.06));c.y+=(hy-c.y)*.08;c.f=P.x>c.x?1:-1;
+      if(--c.t<=0){if(pause||P.y>FLOOR+10){c.t=20;}
+        else{const tx=Math.max(V.CH0,Math.min(V.CH1-60,P.x+P.vx*16));
+          if(safeX(tx)){c.t=30;}else{c.st='warn';c.t=c.warnT=V.WARN();c.tx=tx;c.ty=surfY(tx);V.cnt.warn=(V.cnt.warn|0)+1;}}}}
+    else if(c.st==='warn'){ // aviso: sombra en el suelo + ojos rojos; NINGÚN sonido
+      const k=1-c.t/c.warnT;c.sh=Math.min(.85,.15+k*.8);c.eye=Math.min(1,.4+k*.7);
+      c.x+=(c.tx-c.x)*.12;c.y+=((96)-c.y)*.1;c.f=c.tx>=c.x?1:-1;
+      if(--c.t<=0){c.st='dive';c.t=12;c.a0x=c.x;c.a0y=c.y;c.ty=surfY(c.tx);V.cnt.dive++;}}
+    else if(c.st==='dive'){const k=1-c.t/12;c.x=c.a0x+(c.tx-c.a0x)*k;c.y=c.a0y+((c.ty-24)-c.a0y)*k;c.sh=.9;c.eye=1;
+      if(!c.hit&&P.inv<=0&&P.dashT<=0&&!(P.slideT>0)&&Math.abs(P.x-c.x)<54&&P.y>c.y-40&&P.y-(P.h||90)<c.y+30){c.hit=1;V.cnt.hit++;try{hurtHz(V.dmg(),P.x>=c.x?1:-1);if(P.hurtT>0){P.vx=(P.x>=c.x?1:-1)*7;P.vy=-5;}}catch(_){}}
+      if(--c.t<=0){c.st='rec';c.t=22;try{S('slam');shake=Math.max(shake,8);burst(c.tx,c.ty-6,18,'#8a7a7a',5);burst(c.tx,c.ty-10,8,'#ff5030',4);}catch(_){}}}
+    else if(c.st==='rec'){c.sh*=.8;c.eye*=.97;if(--c.t<=0){c.st='rise';c.t=30;}}
+    else if(c.st==='rise'){c.y+=(118-c.y)*.1;c.x+=(P.x-c.side*230-c.x)*.03;c.sh*=.8;if(--c.t<=0){c.st='cruise';c.side=-c.side;c.hit=0;c.t=(rnd(80,125))|0;}}
+    else if(c.st==='leave'){c.y-=4;c.x+=6;c.sh*=.8;c.eye*=.96;if(--c.t<=0)V.ch=null;}}
+  function chDraw(){const c=V.ch;if(!c)return;const C=ctx;
+    if(c.sh>.02&&(c.st==='warn'||c.st==='dive'||c.st==='rec')){const sx=c.tx-cam,sy=c.ty,r=34+c.sh*44;
+      C.save();C.globalAlpha=c.sh*.55;C.fillStyle='#000';C.beginPath();C.ellipse(sx,sy-2,r*1.25,r*.3,0,0,6.283);C.fill();
+      C.globalAlpha=c.sh;C.beginPath();C.ellipse(sx,sy-2,r,r*.22,0,0,6.283);C.fill();
+      // borde rojizo de la sombra (la luna roja la recorta contra la piedra): se ve aun sobre suelo oscuro
+      C.globalCompositeOperation='lighter';C.globalAlpha=c.sh*(.55+.25*Math.sin(c.fr*.3));C.strokeStyle='#ff3a24';C.lineWidth=2;
+      C.beginPath();C.ellipse(sx,sy-2,r,r*.22,0,0,6.283);C.stroke();C.restore();}
+    const F=ES.gargolaF,an=c.st==='dive'?F.dive:F.hover;if(!an||!an.img||!an.img.naturalWidth)return;
+    const fi=c.st==='dive'?Math.min(an.count-1,(c.fr>>2)%an.count):(c.fr>>2)%an.count,sc=.7,x=c.x-cam,y=c.y;
+    {const gr=C.createRadialGradient(x,y-an.h*sc*.1,0,x,y-an.h*sc*.1,an.h*sc*.75);gr.addColorStop(0,'rgba(170,30,30,'+(.28+.3*c.eye)+')');gr.addColorStop(1,'rgba(120,0,0,0)');
+     C.save();C.globalCompositeOperation='lighter';C.fillStyle=gr;C.fillRect(x-an.h*sc,y-an.h*sc,an.h*sc*2,an.h*sc*2);C.restore();}
+    C.save();C.translate(x,y);C.scale(c.f*sc,sc);
+    C.drawImage(an.img,fi*an.w,0,an.w,an.h,-an.ax,-an.h*.55,an.w,an.h);C.restore();
+    if(c.eye>.05){const ex=x+c.f*22,ey=y-an.h*sc*.30;C.save();C.globalCompositeOperation='lighter';
+      for(const d of [-6,6]){const g=C.createRadialGradient(ex+d,ey,0,ex+d,ey,10+c.eye*10);g.addColorStop(0,'rgba(255,60,40,'+(.9*c.eye)+')');g.addColorStop(1,'rgba(255,0,0,0)');C.fillStyle=g;C.fillRect(ex+d-22,ey-22,44,44);
+        C.fillStyle='rgba(255,220,200,'+c.eye+')';C.fillRect(ex+d-1.5,ey-1,3,2);}
+      C.restore();}}
+  // ---------- 6) barrera de la cornisa secreta: tampoco se pasa por debajo de la repisa ----------
+  function gateUpd(){for(const g of gates){if(g.open||g.id!=='z6d'||!g.base)continue;const hw=g.w/2+P.w/2;
+    if(P.y>g.base+6&&P.y<=FLOOR-62&&Math.abs(P.x-g.x)<hw){P.x=P.x<g.x?g.x-hw:g.x+hw;P.vx=0;g.hintT=150;}}}
+  // ---------- hooks ----------
+  update=function(){
+    const r=ORIG.update.apply(this,arguments);
+    try{
+      if(stage===5&&MZ&&state==='play'&&!trans){
+        if(alive()){
+          if(P.x>V.TRIG[1])V.say(1);
+          if(P.x>V.TRIG[2])V.say(2);
+          if(P.x>V.TRIG[6])V.say(6);
+          if(!V.ch&&!V.noChase&&!SAVE.gt.ch161&&P.x>V.CH0&&P.x<V.CH1)chStart();
+        }
+        shrineUpd();gateUpd();
+        if(V.ch)chUpd();
+      }else if(stage!==5){V.ch=null;V.q.length=0;V.box=null;}
+      if(state==='play')boxUpd();
+      if(P&&P.hp<=0)V.ch=null;
+    }catch(e){V.err=String(e);}
+    return r;};
+  drawPlay=function(){
+    const r=ORIG.drawPlay.apply(this,arguments);
+    try{if(stage===5&&V.ch)chDraw();boxDraw();}catch(e){V.err=String(e);}
+    return r;};
+  garAI=function(e,dx,ad,dir){
+    const s0=e.st;const r=ORIG.garAI.apply(this,arguments);
+    try{if(s0!=='rest'&&e.st==='rest'&&!e.l161a){e.l161a=1;speak(V.L['7a']);V.log.push('7a');}
+        if(s0==='gdive'&&e.st==='gstun'&&!e.l161b){e.l161b=1;speak(V.L['7b']);V.log.push('7b');}}catch(_){}
+    return r;};
+  {const _sg=startGame;startGame=function(){V.q.length=0;V.box=null;V.ch=null;return _sg.apply(this,arguments);};for(const k of Object.keys(_sg))startGame[k]=_sg[k];}
+  showCards=function(arr,then){
+    try{if(stage===5&&Array.isArray(arr))arr=arr.map(s=>typeof s==='string'&&s.indexOf('PASO SOLAR\nLa guardiana lo custodiaba')===0?s+'\nLa BARRERA DE LUZ del santuario ya no te detendrá.':s);}catch(_){}
+    return ORIG.showCards.call(this,arr,then);};
+
+  // ---------- 7) combinación de botones al seleccionar una técnica / hoja / hechizo ----------
+  // Tomada del código real (v92, v95, v133, v135, v140, SP58, fireSpec). No inventada.
+  const BTN={
+    down:  {lab:'▼', bg:'rgba(18,16,14,.95)', bd:'#f1c40f', sh:'sq'},
+    up:    {lab:'▲', bg:'rgba(18,16,14,.95)', bd:'#f1c40f', sh:'sq', sub:'MIRAR'},
+    jump:  {lab:'▲', bg:'rgba(52,152,219,.45)', bd:'#54a0ff', sh:'c'},
+    sword: {lab:'⚔️', bg:'rgba(231,76,60,.4)', bd:'#ff6b6b', sh:'c'},
+    orb:   {lab:'🔆', bg:'rgba(255,190,60,.4)', bd:'#ffd166', sh:'c'},
+    special:{lab:'✦', bg:'rgba(255,120,0,.4)', bd:'#ffd166', sh:'c'},
+    swap:  {lab:'⟳', bg:'rgba(255,200,80,.4)', bd:'#ffd166', sh:'c'},
+    spell: {lab:'✦', bg:'rgba(90,60,180,.5)', bd:'#9a7aff', sh:'c'},
+    dash:  {lab:'»', bg:'rgba(155,89,182,.4)', bd:'#c39bd3', sh:'c'}
+  };
+  // ck → {when, seq, pc, note}. seq: button ids, '+' or a short word.
+  V.COMBO={
+    vendaval:{when:'En el aire', seq:['orb'], pc:'L', note:'▼ o ▲ MIRAR apunta un poco'},
+    eco:{when:'Suelo o aire, a la vez', seq:['sword','+','orb'], pc:'K + L'},
+    dive:{when:'Después del doble salto, en el aire', seq:['down','+','sword'], pc:'↓ + K'},
+    charge:{when:'Sostén y suelta', seq:['sword'], pc:'sostén K y suelta', hold:1},
+    solar:{when:'Elígela y enciéndela', seq:['swap','luego','special'], pc:'Q, luego I'},
+    tor:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    ecl:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    lan:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    pac:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    esc:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    met:{when:'Equípala y lánzala', seq:['spell'], pc:'G'},
+    resp:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    tormenta:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    plasma:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    rafaga:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    luz:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    escudo:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'},
+    marea:{when:'Elígela y lánzala', seq:['swap','luego','special'], pc:'Q, luego I'}
+  };
+  function ckOf(r){
+    if(!r)return null;
+    if(r.ck&&V.COMBO[r.ck])return r.ck;
+    const n=r.n||'';
+    if(/Vendaval/i.test(n))return 'vendaval';
+    if(/Danza del Eco/i.test(n))return 'eco';
+    if(/Caída Solar/i.test(n))return 'dive';
+    if(/Tajo Cargado/i.test(n))return 'charge';
+    if(/Espada Solar/i.test(n))return 'solar';
+    if(r.k&&V.COMBO[r.k])return r.k;
+    const s=SP58&&SP58.find(x=>x.n===n);if(s)return s.k;
+    const e=typeof SPECS==='object'&&SPECS.find(x=>x.n===n);if(e)return e.id;
+    return null;
+  }
+  V.ckOf=ckOf;
+  // learned / usable in inventory (not just a sheet waiting to be translated)
+  function tecList161(){
+    const L=[];
+    const add=(ck,i,c,n,x)=>{L.push({ck,i,c,n,x,d:'',p:0});};
+    try{if(ownedDive140())add('dive','↓','#ffe27a','Caída Solar','APRENDIDA');}catch(_){}
+    try{if(learnedCharge140())add('charge','⚔','#ffd0a0','Tajo Cargado','APRENDIDA');}catch(_){}
+    try{if(ownedSolar140())add('solar','☀','#ffd24a','Espada Solar','APRENDIDA');}catch(_){}
+    try{if(owned133())add('vendaval','⚔','#ffe27a','Tajo del Vendaval','APRENDIDA');}catch(_){}
+    try{if(owned135())add('eco','⚔','#ffb25a','Danza del Eco','APRENDIDA');}catch(_){}
+    return L;
+  }
+  V.tecList=tecList161;
+  const COMBO_H=56, COMBO_SZ=34;
+  function drawCombo161(C,x,y,w,h,combo){
+    if(!combo)return {x:0,y:0,w:0,h:0};
+    h=h||COMBO_H;
+    C.save();
+    C.fillStyle='rgba(10,6,14,.98)';C.fillRect(x,y,w,h);
+    C.strokeStyle='rgba(241,196,15,.75)';C.lineWidth=2;C.strokeRect(x+1,y+1,w-2,h-2);
+    const cy=y+h/2, sz=COMBO_SZ;
+    let cx=x+12;
+    C.textAlign='left';C.textBaseline='middle';
+    C.font='bold 16px Georgia';C.fillStyle='#ffe08a';
+    C.fillText(combo.when,cx,cy);cx+=C.measureText(combo.when).width+12;
+    if(combo.hold){C.font='bold 15px Georgia';C.fillStyle='#f0e0c0';C.fillText('sostén',cx,cy);cx+=C.measureText('sostén').width+8;}
+    for(const t of combo.seq){
+      const b=BTN[t];
+      if(b){
+        C.beginPath();
+        if(b.sh==='c')C.arc(cx+sz/2,cy,sz/2-0.5,0,7);
+        else{const r=6;C.moveTo(cx+r,cy-sz/2);C.arcTo(cx+sz,cy-sz/2,cx+sz,cy+sz/2,r);C.arcTo(cx+sz,cy+sz/2,cx,cy+sz/2,r);C.arcTo(cx,cy+sz/2,cx,cy-sz/2,r);C.arcTo(cx,cy-sz/2,cx+sz,cy-sz/2,r);}
+        C.closePath();C.fillStyle=b.bg;C.fill();C.strokeStyle=b.bd;C.lineWidth=2.2;C.stroke();
+        C.font='bold 18px Georgia';C.fillStyle='#fff8e8';C.textAlign='center';C.fillText(b.lab,cx+sz/2,cy+1);
+        if(b.sub){C.font='bold 9px Georgia';C.fillStyle='#ffd166';C.fillText(b.sub,cx+sz/2,cy+sz/2+6);}
+        C.textAlign='left';cx+=sz+8;
+      }else if(t==='+'){
+        C.font='bold 22px Georgia';C.fillStyle='#ffd27a';C.fillText('+',cx,cy);cx+=18;
+      }else{
+        C.font='bold 15px Georgia';C.fillStyle='#f0e0c0';C.fillText(t,cx,cy);cx+=C.measureText(t).width+8;
+      }
+    }
+    if(combo.pc){
+      C.font='bold 14px Georgia';C.fillStyle='#d8c8a0';
+      const pc='teclado: '+combo.pc;
+      // si no cabe en la misma fila, va a la derecha o se recorta con el ancho del recuadro
+      const pw=C.measureText(pc).width;
+      if(cx+pw+12>x+w){C.textAlign='right';C.fillText(pc,x+w-12,y+h-12);}
+      else {C.fillText(pc,cx+6,cy);}
+    }
+    C.restore();C.textAlign='left';C.textBaseline='alphabetic';
+    return {x,y,w,h};
+  }
+  V.drawCombo=function(C,x,y,w,h,ck){return drawCombo161(C,x,y,w,h,V.COMBO[ck]);};
+  V.comboBox=null;
+
+  if(typeof rows94==='function'){
+    const _r0=rows94;
+    rows94=function(t){
+      const L=_r0.apply(this,arguments);
+      if(t===1){for(const r of L){const k=ckOf(r);if(k)r.ck=k;}}
+      return L;
+    };
+    for(const k of Object.keys(_r0))if(!(k in rows94))rows94[k]=_r0[k];
+  }
+  if(typeof draw94==='function'){
+    const _d=draw94;
+    draw94=function(){
+      const r=_d.apply(this,arguments);
+      try{
+        V.comboBox=null;
+        if(!(V94&&V94.m==='trade'&&V94.tab===1))return r;
+        const R=rows94(1),row=R[V94.sel],ck=ckOf(row);
+        if(!ck)return r;
+        const C=ctx,x0=150,y0=22,pw=500,ph=406;
+        const box=drawCombo161(C,x0+16,y0+ph-40-8-COMBO_H,pw-32,COMBO_H,V.COMBO[ck]);
+        V.comboBox=box;V.comboCk=ck;V.comboWhere='ozmar';
+      }catch(e){V.err=String(e);}
+      return r;
+    };
+    for(const k of Object.keys(_d))if(!(k in draw94))draw94[k]=_d[k];
+  }
+  // inventario: botón TÉCNICAS + panel, y combo en el panel de HECHIZOS
+  function drawTecInv161(){
+    const C=ctx,x0=150,y0=22,pw=500,ph=406,L=tecList161();
+    C.fillStyle='rgba(16,10,22,1)';C.fillRect(x0+4,y0+52,pw-8,ph-56);
+    ECOUI.rows=ECOUI.rows.filter(r=>r.i===-1);
+    C.font='bold 14px Georgia';C.fillStyle='#ffd27a';C.textAlign='center';
+    C.fillText('⚔ TÉCNICAS Y HOJAS DE COMBATE',x0+pw/2,y0+70);
+    C.font='11px Georgia';C.fillStyle='#bba';
+    C.fillText(L.length?'Toca una para ver cómo se invoca':'Aún no aprendes ninguna. Las hojas se traducen con Ozmar.',x0+pw/2,y0+86);
+    C.textAlign='left';
+    if(!L.length){/* empty */}
+    else{
+      const rh=Math.min(44,Math.floor((ph-220)/Math.max(1,L.length)));
+      if(ECOUI.sel==null||ECOUI.sel>=L.length)ECOUI.sel=0;
+      L.forEach((row,i)=>{
+        const y=y0+98+i*rh,rx=x0+16,rw=pw-32,sel=i===ECOUI.sel;
+        C.fillStyle=sel?'rgba(184,134,11,.3)':'rgba(255,255,255,.05)';C.fillRect(rx,y,rw,rh-4);
+        if(sel){C.strokeStyle='#ffd27a';C.strokeRect(rx+.5,y+.5,rw,rh-4);}
+        C.font='18px serif';C.fillStyle=row.c;C.fillText(row.i,rx+8,y+rh/2+5);
+        C.font='bold 13px Georgia';C.fillStyle='#f5e6c8';C.fillText(row.n,rx+40,y+16);
+        C.font='10px Georgia';C.fillStyle='#9fe8c0';C.fillText(row.x,rx+40,y+30);
+        ECOUI.rows.push({x:rx,y,w:rw,h:rh-4,i:'tec'+i});
+      });
+      const row=L[ECOUI.sel];
+      if(row){const box=drawCombo161(C,x0+16,y0+ph-46-8-COMBO_H,pw-32,COMBO_H,V.COMBO[row.ck]);V.comboBox=box;V.comboCk=row.ck;V.comboWhere='inv';}
+    }
+    C.fillStyle='#3a2a5a';C.fillRect(x0+104,y0+ph-46,pw-120,32);
+    C.font='bold 13px Georgia';C.fillStyle='#e0d0ff';C.textAlign='center';
+    C.fillText('← Volver al inventario',x0+104+(pw-120)/2,y0+ph-25);C.textAlign='left';
+    ECOUI.rows.push({x:x0+104,y:y0+ph-46,w:pw-120,h:32,i:'tecBack'});
+  }
+  if(typeof ecoDraw==='function'){
+    const _ed=ecoDraw;
+    ecoDraw=function(){
+      const r=_ed.apply(this,arguments);
+      try{
+        if(!(typeof ECOUI!=='undefined'&&ECOUI.open&&state==='play'&&P))return r;
+        const C=ctx,x0=150,y0=22,pw=500,ph=406,shop=ECOUI.open==='shop';
+        if(ECOUI.tab==='tec'){drawTecInv161();return r;}
+        // botón TÉCNICAS en el inventario (no en la tienda de Ozmar, ahí ya está la pestaña Hechizos)
+        if(ECOUI.open==='inv'&&!ECOUI.tab){
+          const bx=x0+176,by=y0+ph-78,bw=130,bh=30;
+          C.fillStyle='rgba(184,134,11,.28)';C.fillRect(bx,by,bw,bh);
+          C.strokeStyle='#ffd27a';C.lineWidth=1.5;C.strokeRect(bx+.5,by+.5,bw,bh);
+          C.font='bold 13px Georgia';C.fillStyle='#ffe6b0';C.textAlign='center';
+          C.fillText('⚔ TÉCNICAS',bx+bw/2,by+20);C.textAlign='left';
+          ECOUI.rows.push({x:bx,y:by,w:bw,h:bh,i:'tec'});
+        }
+        // combo al seleccionar un hechizo en el panel HECHIZOS (inventario o tienda vieja)
+        if(ECOUI.tab==='sp'){
+          const s=SPS(),S0=SP58[ECOUI.sel];
+          if(S0&&V.COMBO[S0.k]){
+            const box=drawCombo161(C,x0+16,y0+ph-74-6-COMBO_H,pw-32,COMBO_H,V.COMBO[S0.k]);
+            V.comboBox=box;V.comboCk=S0.k;V.comboWhere='hechizos';
+          }
+        }
+      }catch(e){V.err=String(e);}
+      return r;
+    };
+    for(const k of Object.keys(_ed))if(!(k in ecoDraw))ecoDraw[k]=_ed[k];
+  }
+  if(typeof ecoAct==='function'){
+    const _ea=ecoAct;
+    ecoAct=function(i){
+      if(i==='tec'){ECOUI.tab='tec';ECOUI.sel=0;S&&S('note');return;}
+      if(i==='tecBack'){ECOUI.tab=null;ECOUI.sel=0;S&&S('note');return;}
+      if(typeof i==='string'&&i.startsWith('tec')&&i!=='tec'&&i!=='tecBack'){
+        ECOUI.sel=+i.slice(3);S&&S('note');return;
+      }
+      return _ea.apply(this,arguments);
+    };
+    for(const k of Object.keys(_ea))if(!(k in ecoAct))ecoAct[k]=_ea[k];
+  }
+  if(typeof ecoUpd==='function'){
+    const _eu=ecoUpd;
+    ecoUpd=function(){
+      if(ECOUI&&ECOUI.open&&ECOUI.tab==='tec'){
+        if(state!=='play'||trans){ECOUI.open=null;ECOUI.tab=null;return false;}
+        if(ECOUI.msgT>0)ECOUI.msgT--;ECOUI.t++;
+        const L=tecList161(),n=Math.max(1,L.length);
+        if(PR.jump||PR.lookup)ECOUI.sel=(ECOUI.sel+n-1)%n;
+        if(PR.down)ECOUI.sel=(ECOUI.sel+1)%n;
+        if(ECOUI.t>6&&(PR.dash||PR.inv||PR.special||PR.map)){ECOUI.tab=null;}
+        clearPR();anyPress=false;return true;
+      }
+      return _eu.apply(this,arguments);
+    };
+    for(const k of Object.keys(_eu))if(!(k in ecoUpd))ecoUpd[k]=_eu[k];
+  }
+
+
+  // HUD HTML (mochila, poción, pausa, mapa, sonido) queda detrás / oculto con el inventario o una lectura abiertos
+  if(!document.getElementById('s161hud')){
+    const st=document.createElement('style');st.id='s161hud';
+    st.textContent=
+      '#game.hideHud161 #bM,#game.hideHud161 #bMap,#game.hideHud161 #bPa,#game.hideHud161 #bInv,#game.hideHud161 #bQk,#game.hideHud161 #bDev,#game.hideHud161 #bSp,'+
+      '#game.modal119 #bM,#game.modal119 #bMap,#game.modal119 #bPa,#game.modal119 #bInv,#game.modal119 #bQk,#game.modal119 #bDev,#game.modal119 #bSp,'+
+      '#game.read158 #bM,#game.read158 #bMap,#game.read158 #bPa,#game.read158 #bInv,#game.read158 #bQk,#game.read158 #bDev,#game.read158 #bSp'+
+      '{visibility:hidden!important;pointer-events:none!important}';
+    document.head.appendChild(st);
+  }
+  function panelOpen161(){
+    try{
+      if(typeof ECOUI!=='undefined'&&ECOUI&&ECOUI.open)return true;
+      if(typeof UI73!=='undefined'&&UI73&&UI73.read)return true;
+      if(typeof readingOpen158==='function'&&readingOpen158())return true;
+      if(typeof on94==='function'&&on94())return true;
+    }catch(_){}
+    return false;
+  }
+  function syncHud161(){
+    const g=document.getElementById('game');
+    if(g)g.classList.toggle('hideHud161',panelOpen161());
+    V.hudHidden=panelOpen161();
+  }
+  V.panelOpen=panelOpen161;
+  if(typeof render==='function'){
+    const _rn=render;
+    render=function(){
+      const r=_rn.apply(this,arguments);
+      try{syncHud161();}catch(e){V.err=String(e);}
+      return r;
+    };
+    for(const k of Object.keys(_rn))if(!(k in render))render[k]=_rn[k];
+  }
+
+  V._chUpd=chUpd;
+  for(const n in ORIG){const nf=window[n],of=ORIG[n];if(typeof nf==='function'&&nf!==of)for(const k of Object.keys(of))if(!(k in nf))nf[k]=of[k];}
+  return V;
+})();
+console.log('v161 ready',window.V161&&window.V161.ok);
 
 </script>
 </body>
