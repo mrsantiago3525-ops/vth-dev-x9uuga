@@ -24064,6 +24064,21 @@ function blit(C,im,x,y,sc){sc=sc||1;const s=C.imageSmoothingEnabled;C.imageSmoot
 V.blit=blit;
 const inMZ=()=>stage===MZ_Z&&MZ75.cur&&!MZ75.tr;
 // ===== 1. piezas en las salas =====
+// ===== v169: parche de muro del Pasillo Largo desde la capa de fondo (misma posición de paralaje que v107BG) =====
+function lPatch169(C){
+ const Lyr=(typeof V107!=='undefined'&&V107.L)?V107.L.L:null;const r=MZ75.cur;if(!Lyr||!r)return;
+ if(1552<cam-60||1362>cam+W+60)return;
+ const Lw=(typeof V110!=='undefined'&&V110.Lw)||362;let px=((cam-r.x0)*.25)%Lw;if(px<0)px+=Lw;
+ const m=C.getTransform(),k=m.a||1; // px de lienzo por unidad de mundo
+ const patch=(x0,y0,x1,y1,sx)=>{const w=x1-x0,h=y1-y0;
+  // x de lienzo del origen = x0 - cam + 88 (v107BG dibuja la capa con identidad); capa: +px+40; fuente: +sx
+  let lx=((x0+sx)-cam+88+px+40)*k, ly=y0*k, lw=w*k, lh=h*k;
+  lx=Math.round(lx);ly=Math.round(ly);lw=Math.round(lw);lh=Math.round(lh);
+  if(lx<0||lx+lw>Lyr.width)return;
+  const sm=C.imageSmoothingEnabled;C.imageSmoothingEnabled=false;C.drawImage(Lyr,lx,ly,lw,lh,x0,y0,w,h);C.imageSmoothingEnabled=sm;};
+ patch(1362,FLOOR-250,1552,FLOOR-118,300);
+ patch(1440,FLOOR-118,1522,FLOOR-22,300);
+ V.cnt.patch=(V.cnt.patch||0)+1;}
 function drawProps(r){const C=ctx,id=r.id,t=MZ75.t||0;
  if(id==='T'){
   blit(C,S.stain,6420,FLOOR-2,1.25);blit(C,S.stain,6700,FLOOR-3,0.7);
@@ -24083,15 +24098,10 @@ function drawProps(r){const C=ctx,id=r.id,t=MZ75.t||0;
  if(id==='F'){
   for(const [cx,oy,o] of [[MZX.pp-250,0,0],[MZX.pp+250,30,1]]){const sw=Math.round(Math.sin(t*.02+cx)*3);blit(C,o?S.cage2:S.cage,cx-20+sw,MZ_CEIL+oy,1);}
  }
- if(id==='L'){C.save();
-  // tapar la tabla inclinada pintada en el fondo copiando muro limpio de al lado
-  try{const m=C.getTransform(),cv=C.canvas,dx=300;C.setTransform(1,0,0,1,0,0);
-   const X=(wx)=>m.a*wx+m.c*0+m.e, Y=(wy)=>m.b*0+m.d*wy+m.f;
-   const patch=(x0,y0,x1,y1,sx)=>{const px0=X(x0),py0=Y(y0),pw=X(x1)-px0,ph=Y(y1)-py0;C.drawImage(cv,X(x0+sx),py0,pw,ph,px0,py0,pw,ph);};
-   patch(1362,FLOOR-250,1552,FLOOR-118,300);
-   patch(1440,FLOOR-118,1522,FLOOR-22,300);
-  }catch(e){V.err='L '+e;}
-  C.restore();
+ if(id==='L'){
+  // v169: tapar la tabla inclinada con un parche tomado de la capa de fondo pre-renderizada (V107.L.L),
+  // nunca del lienzo principal (copiar cv sobre cv fuerza un flush de GPU en iOS y da tirones).
+  try{lPatch169(C);}catch(e){V.err='L '+e;}
   blit(C,S.door,1400-38,FLOOR-124,1);}
  V.cnt.props++;
 }
@@ -24128,32 +24138,47 @@ function hatchPlat(p){const C=ctx;if(p.x>cam+W+20||p.x+p.w<cam-20)return;
 // ===== 2. ambiente por sala =====
 const TINT={T:'rgba(120,10,10,',O:'rgba(40,110,50,',W:'rgba(70,60,40,',F:'rgba(40,30,120,',L:'rgba(20,30,70,',V:'rgba(30,40,90,'};
 function torchXs(r){const out=[];if(typeof MZT!=='undefined')for(const x of MZT)if(x>=r.x0-40&&x<=mzX1(r)+40)out.push(x);return out;}
+// ===== v169: atmósfera sin crear degradados cada cuadro (se pre-renderizan una vez y se copian) =====
+const A169={ray:{},halo:null,mist:{}};
+function a169Cv(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c;}
+function a169Ray(col,h){const k=col+'|'+h;if(A169.ray[k])return A169.ray[k];
+ const c=a169Cv(184,Math.max(1,Math.ceil(h))),g=c.getContext('2d');
+ // rayo con alfa máxima (a=.07 -> .112) en la parte alta; se dibuja con globalAlpha = (a*1.6)/.112
+ const gr=g.createLinearGradient(10,0,160,h);gr.addColorStop(0,'rgba('+col+',0.112)');gr.addColorStop(1,'rgba('+col+',0)');
+ g.fillStyle=gr;g.beginPath();g.moveTo(0,0);g.lineTo(36,0);g.lineTo(180,h);g.lineTo(90,h);g.closePath();g.fill();
+ return A169.ray[k]=c;}
+function a169Halo(){if(A169.halo)return A169.halo;
+ const c=a169Cv(128,128),g=c.getContext('2d');
+ const gr=g.createRadialGradient(64,64,0,64,64,60);gr.addColorStop(0,'rgba(255,160,60,1)');gr.addColorStop(.5,'rgba(220,100,30,.4)');gr.addColorStop(1,'rgba(200,80,20,0)');
+ g.fillStyle=gr;g.fillRect(0,0,128,128);return A169.halo=c;}
+function a169Mist(mcol){if(A169.mist[mcol])return A169.mist[mcol];
+ const c=a169Cv(1,54),g=c.getContext('2d');const gr=g.createLinearGradient(0,0,0,54);gr.addColorStop(0,'rgba('+mcol+',0)');gr.addColorStop(1,'rgba('+mcol+',.20)');
+ g.fillStyle=gr;g.fillRect(0,0,1,54);return A169.mist[mcol]=c;}
 function atmo(r){const C=ctx,id=r.id,tn=TINT[id];if(!tn)return;const t=MZ75.t||0,vo=(typeof MZVO==='function'?MZVO():0);
  const x0=Math.max(r.x0,cam-60),x1=Math.min(mzX1(r),cam+W+60);if(x1<=x0)return;
  const top=MZ_CEIL-vo;
  C.save();
  // tinte de sala
  C.fillStyle=tn+'.10)';C.fillRect(x0,top,x1-x0,FLOOR-top+6);
- // rayos diagonales
+ // rayos diagonales (sólo los que tocan la pantalla)
  if(id==='F'||id==='L'||id==='O'||id==='V'||id==='W'){
   const col={F:'150,140,230',L:'170,190,230',O:'150,220,160',V:'160,180,230',W:'230,200,150'}[id];
   C.globalCompositeOperation='lighter';
-  const step=id==='L'?240:300;
-  for(let x=Math.floor(x0/step)*step+80;x<x1;x+=step){const a=.05+.02*Math.sin(t*.02+x);
-   const g=C.createLinearGradient(x,top,x+150,FLOOR);g.addColorStop(0,'rgba('+col+','+(a*1.6)+')');g.addColorStop(1,'rgba('+col+',0)');
-   C.fillStyle=g;C.beginPath();C.moveTo(x-10,top);C.lineTo(x+26,top);C.lineTo(x+170,FLOOR);C.lineTo(x+80,FLOOR);C.closePath();C.fill();}
+  const step=id==='L'?240:300,h=FLOOR-top,rc=a169Ray(col,Math.round(h));
+  for(let x=Math.floor(x0/step)*step+80;x<x1;x+=step){if(x+170<cam-20||x-10>cam+W+20)continue;const a=.05+.02*Math.sin(t*.02+x);
+   C.globalAlpha=(a*1.6)/.112;C.drawImage(rc,x-10,top,184,h);}
+  C.globalAlpha=1;
   C.globalCompositeOperation='source-over';}
- // halos cálidos de antorchas con parpadeo
- if(id!=='V'){C.globalCompositeOperation='lighter';
+ // halos cálidos de antorchas con parpadeo (halo pre-renderizado, escalado por el parpadeo)
+ if(id!=='V'){C.globalCompositeOperation='lighter';const hc=a169Halo();
   for(const tx of torchXs(r)){if(tx<cam-160||tx>cam+W+160)continue;const fl=.8+.2*Math.sin(t*.17+tx)*Math.sin(t*.07+tx*.3);
-   const y=MZ_CEIL+64-vo,g=C.createRadialGradient(tx,y,0,tx,y,120*fl);g.addColorStop(0,'rgba(255,160,60,'+(.20*fl)+')');g.addColorStop(.5,'rgba(220,100,30,'+(.08*fl)+')');g.addColorStop(1,'rgba(200,80,20,0)');
-   C.fillStyle=g;C.fillRect(tx-130,y-130,260,260);}
+   const y=MZ_CEIL+64-vo,R=130*fl;C.globalAlpha=.20*fl;C.drawImage(hc,tx-R,y-R,2*R,2*R);}
+  C.globalAlpha=1;
   C.globalCompositeOperation='source-over';}
  // niebla baja
  {const mcol={T:'120,40,40',O:'90,150,90',F:'90,80,160',L:'90,100,140',V:'80,90,140',W:'110,100,90'}[id];
   const off=Math.sin(t*.01)*20;
-  const g=C.createLinearGradient(0,FLOOR-46,0,FLOOR+8);g.addColorStop(0,'rgba('+mcol+',0)');g.addColorStop(1,'rgba('+mcol+',.20)');
-  C.fillStyle=g;C.fillRect(x0+off-20,FLOOR-46,x1-x0+40,54);
+  C.drawImage(a169Mist(mcol),x0+off-20,FLOOR-46,x1-x0+40,54);
   C.fillStyle='rgba('+mcol+',.06)';for(let x=Math.floor(x0/90)*90;x<x1;x+=90){const yy=FLOOR-18+Math.sin(t*.02+x)*4;C.beginPath();C.ellipse(x+off,yy,70,9,0,0,7);C.fill();}}
  C.restore();V.cnt.atmo++;}
 // ===== hooks de dibujo =====
